@@ -1,0 +1,366 @@
+{
+  "title": "Impédances complexes",
+  "subtitle": "Dipôles R, L, C et associations en régime sinusoïdal",
+  "subject": "Physique",
+  "prereq": "Représentation complexe et loi d’Ohm",
+  "objective": "Calculer un courant et son déphasage en conservant les parties réelle et imaginaire de l’impédance.",
+  "lab": "bp",
+  "skills": [
+    "Dipôles",
+    "Associations",
+    "Déphasage"
+  ],
+  "pitfall": "Additionner les modules des impédances en série donne généralement un résultat faux.",
+  "remember": "Additionnez les impédances complexes en série et les admittances complexes en parallèle.",
+  "lesson": "**Obtenir les trois impédances**\n\nEn convention récepteur $\\underline U=Z\\underline I$. Pour R, L, C les impédances sont $R$, $j\\omega L$ et $1/(j\\omega C)$.\n\n**Réduire une association**\n\nEn série les tensions s’ajoutent pour un courant commun, donc $Z_s=Z_1+Z_2$. En parallèle $1/Z_p=1/Z_1+1/Z_2$.\n\n**Lire l’argument**\n\nLa phase de U moins celle de I vaut $\\arg Z$. Une charge inductive retarde le courant. Une charge capacitive l’avance.\n\n**Contrôler les limites**\n\nÀ basse fréquence, L tend vers un fil et C vers une coupure. À haute fréquence, les rôles s’inversent dans ces modèles idéaux.",
+  "questions": [
+    {
+      "prompt": "Quelle impédance pour la bobine idéale ?",
+      "options": [
+        "1/(jωC)",
+        "jωL",
+        "R"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "On inverse l’admittance capacitive.",
+        "La tension est une dérivée du courant.",
+        "La loi d’Ohm est instantanée."
+      ]
+    },
+    {
+      "prompt": "Deux impédances identiques Z en parallèle donnent quoi ?",
+      "options": [
+        "Z/2",
+        "2Z",
+        "1/Z"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Les admittances s’ajoutent.",
+        "Le courant est commun.",
+        "L’admittance relie I à U."
+      ]
+    },
+    {
+      "prompt": "Quel argument pour une résistance positive ?",
+      "options": [
+        "−90°",
+        "90°",
+        "0°"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "La partie imaginaire est négative.",
+        "La partie imaginaire est positive.",
+        "La tension et le courant sont en phase."
+      ]
+    },
+    {
+      "prompt": "Si f double, que devient le module de ZL ?",
+      "options": [
+        "Il est divisé par deux",
+        "Il double",
+        "Elle reste fixe"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La réactance varie en inverse de f.",
+        "La réactance est proportionnelle à f.",
+        "Elle est indépendante de f."
+      ]
+    },
+    {
+      "prompt": "Quel module pour 3 − 3j + 3j Ω ?",
+      "options": [
+        "5 Ω",
+        "4 Ω",
+        "3 Ω"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "√(9 + 16) = 5.",
+        "Le module est la valeur absolue de la réactance pure.",
+        "Les termes imaginaires se compensent."
+      ]
+    },
+    {
+      "prompt": "Quelle impédance pour C ?",
+      "options": [
+        "R",
+        "1/(jωC)",
+        "jωL"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La loi d’Ohm est instantanée.",
+        "On inverse l’admittance capacitive.",
+        "La tension est une dérivée du courant."
+      ]
+    },
+    {
+      "prompt": "Quelle est l’admittance d’une impédance Z ?",
+      "options": [
+        "Z/2",
+        "2Z",
+        "1/Z"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Les admittances s’ajoutent.",
+        "Le courant est commun.",
+        "L’admittance relie I à U."
+      ]
+    },
+    {
+      "prompt": "Quel argument pour ZL à ω positive ?",
+      "options": [
+        "90°",
+        "0°",
+        "−90°"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "La partie imaginaire est positive.",
+        "La tension et le courant sont en phase.",
+        "La partie imaginaire est négative."
+      ]
+    },
+    {
+      "prompt": "Si f double, que devient le module de ZC ?",
+      "options": [
+        "Elle reste fixe",
+        "Il est divisé par deux",
+        "Il double"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Elle est indépendante de f.",
+        "La réactance varie en inverse de f.",
+        "La réactance est proportionnelle à f."
+      ]
+    },
+    {
+      "prompt": "Quel module pour 4j Ω ?",
+      "options": [
+        "5 Ω",
+        "3 Ω",
+        "4 Ω"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "√(9 + 16) = 5.",
+        "Les termes imaginaires se compensent.",
+        "Le module est la valeur absolue de la réactance pure."
+      ]
+    },
+    {
+      "prompt": "Quelle impédance pour un conducteur ohmique ?",
+      "options": [
+        "1/(jωC)",
+        "R",
+        "jωL"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "On inverse l’admittance capacitive.",
+        "La loi d’Ohm est instantanée.",
+        "La tension est une dérivée du courant."
+      ]
+    },
+    {
+      "prompt": "Deux impédances identiques Z en série donnent quoi ?",
+      "options": [
+        "1/Z",
+        "2Z",
+        "Z/2"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "L’admittance relie I à U.",
+        "Le courant est commun.",
+        "Les admittances s’ajoutent."
+      ]
+    },
+    {
+      "prompt": "Quel argument pour ZC à ω positive ?",
+      "options": [
+        "−90°",
+        "0°",
+        "90°"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "La partie imaginaire est négative.",
+        "La tension et le courant sont en phase.",
+        "La partie imaginaire est positive."
+      ]
+    },
+    {
+      "prompt": "Si f double, que devient R idéale ?",
+      "options": [
+        "Il est divisé par deux",
+        "Il double",
+        "Elle reste fixe"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La réactance varie en inverse de f.",
+        "La réactance est proportionnelle à f.",
+        "Elle est indépendante de f."
+      ]
+    },
+    {
+      "prompt": "Quel module pour 3 + 4j Ω ?",
+      "options": [
+        "3 Ω",
+        "4 Ω",
+        "5 Ω"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Les termes imaginaires se compensent.",
+        "Le module est la valeur absolue de la réactance pure.",
+        "√(9 + 16) = 5."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Bobine réelle en alternatif",
+      "task": "R = 30 Ω et L = 40 mH en série à 1000 rad/s sous 5 V efficaces.",
+      "hints": [
+        "Calculez ωL.",
+        "Le module utilise une somme de carrés."
+      ],
+      "parts": [
+        {
+          "label": "Réactance",
+          "unit": "Ω",
+          "expected": 40,
+          "method": "1000 × 0,04 = 40."
+        },
+        {
+          "label": "Module de Z",
+          "unit": "Ω",
+          "expected": 50,
+          "method": "√(30² + 40²) = 50."
+        },
+        {
+          "label": "Courant efficace",
+          "unit": "A",
+          "expected": 0.1,
+          "method": "5/50 = 0,1."
+        }
+      ]
+    },
+    {
+      "title": "Circuit RC série",
+      "task": "R = 100 Ω, C = 10 µF et ω = 1000 rad/s.",
+      "hints": [
+        "La réactance est négative.",
+        "La partie réelle vaut R."
+      ],
+      "parts": [
+        {
+          "label": "Partie imaginaire de Z",
+          "unit": "Ω",
+          "expected": -100,
+          "method": "−1/(1000 × 10⁻⁵) = −100."
+        },
+        {
+          "label": "Module",
+          "unit": "Ω",
+          "expected": 141.421,
+          "method": "100√2 ≈ 141,4."
+        },
+        {
+          "label": "Argument",
+          "unit": "°",
+          "expected": -45,
+          "method": "arctan(−100/100) = −45°."
+        }
+      ]
+    },
+    {
+      "title": "Réactances opposées",
+      "task": "Un RLC série comporte 40 Ω, 80 mH et 20 µF à 1000 rad/s.",
+      "hints": [
+        "Calculez séparément les réactances signées.",
+        "Soustrayez les modules réactifs avant Pythagore."
+      ],
+      "parts": [
+        {
+          "label": "Réactance inductive",
+          "unit": "Ω",
+          "expected": 80,
+          "method": "1000 × 0,08 = 80."
+        },
+        {
+          "label": "Réactance capacitive signée",
+          "unit": "Ω",
+          "expected": -50,
+          "method": "−1/(1000 × 20 µF) = −50."
+        },
+        {
+          "label": "Module total",
+          "unit": "Ω",
+          "expected": 50,
+          "method": "√(40² + (80 − 50)²) = 50."
+        }
+      ]
+    },
+    {
+      "title": "Dérivation RC",
+      "task": "R = 100 Ω et C = 10 µF en parallèle à 1000 rad/s sous 10 V efficaces.",
+      "hints": [
+        "Chaque branche reçoit 10 V.",
+        "Les courants sont en quadrature."
+      ],
+      "parts": [
+        {
+          "label": "Courant efficace dans R",
+          "unit": "A",
+          "expected": 0.1,
+          "method": "10/100 = 0,1."
+        },
+        {
+          "label": "Courant efficace dans C",
+          "unit": "A",
+          "expected": 0.1,
+          "method": "10 × 1000 × 10⁻⁵ = 0,1."
+        },
+        {
+          "label": "Courant efficace total",
+          "unit": "A",
+          "expected": 0.141421,
+          "method": "√(0,1² + 0,1²) ≈ 0,141."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      100,
+      10,
+      100
+    ],
+    "task": "Sur le passe-bande, relevez la phase de la tension sur R de part et d’autre de f₀.",
+    "answer": "Comme la tension sur R est en phase avec le courant, la phase positive à basse fréquence traduit un comportement capacitif. Elle devient négative à haute fréquence."
+  }
+}

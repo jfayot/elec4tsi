@@ -1,0 +1,377 @@
+{
+  "title": "Circuits mobiles et machines électriques",
+  "subtitle": "Freinage, moteurs à courant continu, synchrones et asynchrones",
+  "subject": "Physique",
+  "prereq": "Forces de Laplace, induction et puissance",
+  "objective": "Relier le sens de conversion de l’énergie au mouvement d’une barre ou à la vitesse d’un rotor.",
+  "lab": "motor",
+  "skills": [
+    "Conversion",
+    "Moteur CC",
+    "Champ tournant"
+  ],
+  "pitfall": "Dans une machine asynchrone idéale, un rotor au synchronisme ne voit plus de variation du champ et le couple induit s’annule.",
+  "remember": "Comparez la vitesse du rotor à celle du champ tournant, puis vérifiez le bilan des puissances.",
+  "lesson": "**Déplacer un conducteur**\n\nUne barre de longueur ℓ glisse à vitesse v sur deux rails dans un champ normal B. Le flux varie car la surface varie. En module $e=B\\ell v$.\n\n**Convertir avec une machine à courant continu**\n\nÀ flux fixé et en unités SI, la f.é.m. vaut $E=K\\Omega$ et le couple électromagnétique $C=KI$. En régime établi $U=RI+E$.\n\n**Suivre le champ tournant**\n\nPour p paires de pôles et une fréquence f, la vitesse du champ est $n_s=60f/p$ en tr/min. En machine synchrone, un couple moyen non nul exige un décalage angulaire constant approprié entre champ et rotor.\n\n**Produire du couple par glissement**\n\nEn machine asynchrone, le glissement vaut $g=(n_s-n)/n_s$. Pour une rotation directe, entre zéro et le synchronisme le fonctionnement est moteur. Au-dessus du synchronisme la machine peut restituer de l’énergie.",
+  "questions": [
+    {
+      "prompt": "Quelle expression donne les pertes Joule ?",
+      "options": [
+        "Ri²",
+        "Bℓv",
+        "Bℓi"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le conducteur dissipe de l’énergie.",
+        "La surface balayée par seconde vaut ℓv.",
+        "Le courant interagit avec le champ."
+      ]
+    },
+    {
+      "prompt": "Que vaut la f.é.m. d’un moteur CC à flux fixé ?",
+      "options": [
+        "KΩ",
+        "RI",
+        "KI"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La vitesse fixe la tension induite.",
+        "La loi d’Ohm décrit le cuivre.",
+        "Le courant fixe le couple."
+      ]
+    },
+    {
+      "prompt": "Pour 50 Hz et deux paires de pôles, quelle vitesse synchrone ?",
+      "options": [
+        "3000 tr/min",
+        "1000 tr/min",
+        "1500 tr/min"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "60 × 50 = 3000.",
+        "3000/3 = 1000.",
+        "3000/2 = 1500."
+      ]
+    },
+    {
+      "prompt": "Quelle force exerce le champ sur la barre parcourue par un courant ?",
+      "options": [
+        "Courants de Foucault",
+        "Force de Laplace",
+        "Loi de Lenz"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Ils se referment dans le métal.",
+        "Le champ agit sur le courant.",
+        "Elle traduit l’opposition à la variation du flux."
+      ]
+    },
+    {
+      "prompt": "À tension positive fixée, si KΩ dépasse U, quel signe a I en régime établi ?",
+      "options": [
+        "Nul",
+        "Négatif",
+        "Positif"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "La chute ohmique est nulle.",
+        "U − KΩ est négatif.",
+        "La f.é.m. est nulle et I = U/R."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne la f.é.m. en module sur les rails orthogonaux ?",
+      "options": [
+        "Bℓi",
+        "Bℓv",
+        "Ri²"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le courant interagit avec le champ.",
+        "La surface balayée par seconde vaut ℓv.",
+        "Le conducteur dissipe de l’énergie."
+      ]
+    },
+    {
+      "prompt": "Que vaut son couple électromagnétique ?",
+      "options": [
+        "KΩ",
+        "RI",
+        "KI"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "La vitesse fixe la tension induite.",
+        "La loi d’Ohm décrit le cuivre.",
+        "Le courant fixe le couple."
+      ]
+    },
+    {
+      "prompt": "Pour 50 Hz et trois paires de pôles, quelle vitesse synchrone ?",
+      "options": [
+        "1000 tr/min",
+        "1500 tr/min",
+        "3000 tr/min"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "3000/3 = 1000.",
+        "3000/2 = 1500.",
+        "60 × 50 = 3000."
+      ]
+    },
+    {
+      "prompt": "Dans une plaque en freinage magnétique, quels courants circulent ?",
+      "options": [
+        "Courants de Foucault",
+        "Force de Laplace",
+        "Loi de Lenz"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Ils se referment dans le métal.",
+        "Le champ agit sur le courant.",
+        "Elle traduit l’opposition à la variation du flux."
+      ]
+    },
+    {
+      "prompt": "Si KΩ égale U, quel courant en régime établi pour R positive ?",
+      "options": [
+        "Positif",
+        "Nul",
+        "Négatif"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "La f.é.m. est nulle et I = U/R.",
+        "La chute ohmique est nulle.",
+        "U − KΩ est négatif."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne la force de Laplace en module sur ces rails à courant positif ?",
+      "options": [
+        "Bℓv",
+        "Ri²",
+        "Bℓi"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La surface balayée par seconde vaut ℓv.",
+        "Le conducteur dissipe de l’énergie.",
+        "Le courant interagit avec le champ."
+      ]
+    },
+    {
+      "prompt": "Que vaut sa chute résistive ?",
+      "options": [
+        "KI",
+        "RI",
+        "KΩ"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le courant fixe le couple.",
+        "La loi d’Ohm décrit le cuivre.",
+        "La vitesse fixe la tension induite."
+      ]
+    },
+    {
+      "prompt": "Pour 50 Hz et une paire de pôles, quelle vitesse synchrone ?",
+      "options": [
+        "1000 tr/min",
+        "1500 tr/min",
+        "3000 tr/min"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "3000/3 = 1000.",
+        "3000/2 = 1500.",
+        "60 × 50 = 3000."
+      ]
+    },
+    {
+      "prompt": "Quelle loi donne le sens de la réaction induite ?",
+      "options": [
+        "Loi de Lenz",
+        "Force de Laplace",
+        "Courants de Foucault"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Elle traduit l’opposition à la variation du flux.",
+        "Le champ agit sur le courant.",
+        "Ils se referment dans le métal."
+      ]
+    },
+    {
+      "prompt": "Pour un rotor CC bloqué sous U positif, quel signe a I après le transitoire ?",
+      "options": [
+        "Négatif",
+        "Positif",
+        "Nul"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "U − KΩ est négatif.",
+        "La f.é.m. est nulle et I = U/R.",
+        "La chute ohmique est nulle."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Barre en mouvement",
+      "task": "Une barre de 0,4 m à 5 m/s dans 0,5 T ferme une boucle de 2 Ω. Toutes les directions sont orthogonales. Régime établi, résultats en modules.",
+      "hints": [
+        "Calculez la f.é.m. de mouvement.",
+        "Le courant détermine le freinage."
+      ],
+      "parts": [
+        {
+          "label": "F.é.m.",
+          "unit": "V",
+          "expected": 1,
+          "method": "0,5 × 0,4 × 5 = 1."
+        },
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.5,
+          "method": "1/2 = 0,5."
+        },
+        {
+          "label": "Force de freinage",
+          "unit": "N",
+          "expected": 0.1,
+          "method": "0,5 × 0,4 × 0,5 = 0,1."
+        }
+      ]
+    },
+    {
+      "title": "Moteur de robot",
+      "task": "En régime établi U = 24 V, R = 2 Ω, K = 0,2 en SI et Ω = 90 rad/s.",
+      "hints": [
+        "La f.é.m. s’oppose à l’alimentation.",
+        "Le couple vaut KI."
+      ],
+      "parts": [
+        {
+          "label": "F.é.m.",
+          "unit": "V",
+          "expected": 18,
+          "method": "0,2 × 90 = 18."
+        },
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 3,
+          "method": "(24 − 18)/2 = 3."
+        },
+        {
+          "label": "Couple",
+          "unit": "N·m",
+          "expected": 0.6,
+          "method": "0,2 × 3 = 0,6."
+        }
+      ],
+      "trace": {
+        "experiment": "motor",
+        "params": [
+          24,
+          2,
+          0.2,
+          90
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Pompe asynchrone",
+      "task": "Un moteur à deux paires de pôles alimenté à 50 Hz tourne à 1440 tr/min.",
+      "hints": [
+        "Divisez 60f par le nombre de paires.",
+        "Rapportez l’écart à la vitesse du champ."
+      ],
+      "parts": [
+        {
+          "label": "Vitesse synchrone",
+          "unit": "tr/min",
+          "expected": 1500,
+          "method": "60 × 50/2 = 1500."
+        },
+        {
+          "label": "Écart champ moins rotor",
+          "unit": "tr/min",
+          "expected": 60,
+          "method": "1500 − 1440 = 60."
+        },
+        {
+          "label": "Glissement en pourcentage",
+          "unit": "%",
+          "expected": 4,
+          "method": "100 × 60/1500 = 4."
+        }
+      ]
+    },
+    {
+      "title": "Récupération d’énergie",
+      "task": "Une machine CC tourne à 150 rad/s. K = 0,1 en SI, U = 12 V et R = 1,5 Ω. Utilisez la convention moteur en régime établi.",
+      "hints": [
+        "Comparez E à U.",
+        "Le courant est algébrique."
+      ],
+      "parts": [
+        {
+          "label": "F.é.m.",
+          "unit": "V",
+          "expected": 15,
+          "method": "0,1 × 150 = 15."
+        },
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": -2,
+          "method": "(12 − 15)/1,5 = −2."
+        },
+        {
+          "label": "Puissance électrique reçue",
+          "unit": "W",
+          "expected": -24,
+          "method": "12 × (−2) = −24, la machine fournit 24 W."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      12,
+      2,
+      0.1,
+      80
+    ],
+    "task": "Augmentez la vitesse jusqu’au changement de signe du couple, puis dépassez cette vitesse.",
+    "answer": "À 120 rad/s la f.é.m. égale 12 V. Au-delà, le courant devient négatif et la machine restitue de l’énergie à la source idéale."
+  }
+}

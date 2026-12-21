@@ -1,0 +1,377 @@
+{
+  "title": "Oscillations libres LC et RLC",
+  "subtitle": "Pulsation propre, amortissement et facteur de qualité",
+  "subject": "Physique",
+  "prereq": "Circuits RC et RL, équations du second ordre",
+  "objective": "Relier la forme d’un transitoire au facteur de qualité d’un circuit série.",
+  "lab": "rlc",
+  "skills": [
+    "Pulsation",
+    "Régimes",
+    "Bilan énergétique"
+  ],
+  "pitfall": "Le seuil critique Q = 1/2 caractérise la réponse libre. Le seuil du pic de tension en régime forcé est différent.",
+  "remember": "Les racines de l’équation caractéristique déterminent la durée et la forme de la réponse.",
+  "lesson": "**Établir l’équation**\n\nPour un RLC série, $LCu_C''+RCu_C'+u_C=E$. On a remplacé i par $Cu_C'$ dans la loi des mailles.\n\n**Classer les solutions**\n\nLe signe de $\\alpha^2-\\omega_0^2$ distingue les régimes. La résistance critique vaut $2\\sqrt{L/C}$.\n\n**Fixer les constantes**\n\nLa tension initiale donne x(0) et le courant initial donne $x'(0)=i(0)/C$.\n\n**Retrouver la conservation**\n\nEn régime libre $W=Cu_C^2/2+Li^2/2$ et $W'=-Ri^2$. Sans résistance, l’énergie oscille entre les deux composants.",
+  "questions": [
+    {
+      "prompt": "Quelle expression donne ω₀ ?",
+      "options": [
+        "1/√(LC)",
+        "R/(2L)",
+        "√(L/C)/R"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le produit LC est un temps au carré.",
+        "C’est la moitié du coefficient de la dérivée première.",
+        "Le rapport est sans dimension."
+      ]
+    },
+    {
+      "prompt": "Q = 0,5. Quel régime libre ?",
+      "options": [
+        "Apériodique",
+        "Critique",
+        "Pseudo-périodique"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Les racines sont réelles distinctes.",
+        "La racine est double.",
+        "Les racines sont complexes."
+      ]
+    },
+    {
+      "prompt": "Où est dissipée l’énergie par effet Joule ?",
+      "options": [
+        "Dans R",
+        "Dans C",
+        "Dans L"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "La perte vaut Ri².",
+        "Le stock vaut Cu²/2.",
+        "Le stock vaut Li²/2."
+      ]
+    },
+    {
+      "prompt": "Si C quadruple à L fixe, que devient ω₀ ?",
+      "options": [
+        "Doublée",
+        "Inchangée",
+        "Divisée par deux"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le dénominateur est divisé par deux.",
+        "Seuls L et C interviennent.",
+        "La racine de C double."
+      ]
+    },
+    {
+      "prompt": "Avec L = 1 H, C = 100 µF, quelle R pour Q = 1 ?",
+      "options": [
+        "200 Ω",
+        "0 Ω",
+        "100 Ω"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "2√(1/0,0001) = 200.",
+        "On supprime les pertes.",
+        "√(L/C) vaut 100 Ω."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne α ?",
+      "options": [
+        "1/√(LC)",
+        "√(L/C)/R",
+        "R/(2L)"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le produit LC est un temps au carré.",
+        "Le rapport est sans dimension.",
+        "C’est la moitié du coefficient de la dérivée première."
+      ]
+    },
+    {
+      "prompt": "Q = 0,2. Quel régime libre ?",
+      "options": [
+        "Apériodique",
+        "Critique",
+        "Pseudo-périodique"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Les racines sont réelles distinctes.",
+        "La racine est double.",
+        "Les racines sont complexes."
+      ]
+    },
+    {
+      "prompt": "Où est stockée l’énergie électrique ?",
+      "options": [
+        "Dans R",
+        "Dans C",
+        "Dans L"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "La perte vaut Ri².",
+        "Le stock vaut Cu²/2.",
+        "Le stock vaut Li²/2."
+      ]
+    },
+    {
+      "prompt": "Si L est divisée par quatre à C fixe, que devient ω₀ ?",
+      "options": [
+        "Doublée",
+        "Divisée par deux",
+        "Inchangée"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le dénominateur est divisé par deux.",
+        "La racine de C double.",
+        "Seuls L et C interviennent."
+      ]
+    },
+    {
+      "prompt": "Avec L = 1 H, C = 100 µF, quelle R pour un LC idéal ?",
+      "options": [
+        "200 Ω",
+        "0 Ω",
+        "100 Ω"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "2√(1/0,0001) = 200.",
+        "On supprime les pertes.",
+        "√(L/C) vaut 100 Ω."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne Q en série ?",
+      "options": [
+        "R/(2L)",
+        "1/√(LC)",
+        "√(L/C)/R"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "C’est la moitié du coefficient de la dérivée première.",
+        "Le produit LC est un temps au carré.",
+        "Le rapport est sans dimension."
+      ]
+    },
+    {
+      "prompt": "Q = 2. Quel régime libre ?",
+      "options": [
+        "Apériodique",
+        "Pseudo-périodique",
+        "Critique"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Les racines sont réelles distinctes.",
+        "Les racines sont complexes.",
+        "La racine est double."
+      ]
+    },
+    {
+      "prompt": "Où est stockée l’énergie magnétique ?",
+      "options": [
+        "Dans L",
+        "Dans R",
+        "Dans C"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Le stock vaut Li²/2.",
+        "La perte vaut Ri².",
+        "Le stock vaut Cu²/2."
+      ]
+    },
+    {
+      "prompt": "Si R double, que devient ω₀ ?",
+      "options": [
+        "Inchangée",
+        "Divisée par deux",
+        "Doublée"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Seuls L et C interviennent.",
+        "La racine de C double.",
+        "Le dénominateur est divisé par deux."
+      ]
+    },
+    {
+      "prompt": "Avec L = 1 H, C = 100 µF, quelle R critique ?",
+      "options": [
+        "100 Ω",
+        "200 Ω",
+        "0 Ω"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "√(L/C) vaut 100 Ω.",
+        "2√(1/0,0001) = 200.",
+        "On supprime les pertes."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Oscillateur idéal",
+      "task": "L = 100 mH, C = 10 µF, R = 0.",
+      "hints": [
+        "Calculez LC.",
+        "La période vaut 2π/ω₀."
+      ],
+      "parts": [
+        {
+          "label": "Pulsation propre",
+          "unit": "rad/s",
+          "expected": 1000,
+          "method": "1/√(0,1 × 10⁻⁵) = 1000."
+        },
+        {
+          "label": "Fréquence",
+          "unit": "Hz",
+          "expected": 159.15494,
+          "method": "1000/(2π) ≈ 159."
+        },
+        {
+          "label": "Période",
+          "unit": "s",
+          "expected": 0.006283185,
+          "method": "2π/1000 ≈ 6,28 ms."
+        }
+      ]
+    },
+    {
+      "title": "Retour amorti",
+      "task": "L = 100 mH, C = 10 µF et R = 120 Ω.",
+      "hints": [
+        "Trouvez la pulsation propre.",
+        "Soustrayez les carrés pour la pseudo-pulsation."
+      ],
+      "parts": [
+        {
+          "label": "Pulsation propre",
+          "unit": "rad/s",
+          "expected": 1000,
+          "method": "1/√(LC) = 1000."
+        },
+        {
+          "label": "α",
+          "unit": "1/s",
+          "expected": 600,
+          "method": "120/(2 × 0,1) = 600."
+        },
+        {
+          "label": "Pseudo-pulsation",
+          "unit": "rad/s",
+          "expected": 800,
+          "method": "√(1000² − 600²) = 800."
+        }
+      ],
+      "trace": {
+        "experiment": "rlc",
+        "params": [
+          5,
+          120,
+          100,
+          10
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Réglage critique",
+      "task": "L = 40 mH, C = 4 µF. On cherche la transition entre les régimes.",
+      "hints": [
+        "Évaluez √(L/C).",
+        "La résistance critique vaut deux fois cette impédance."
+      ],
+      "parts": [
+        {
+          "label": "Pulsation propre",
+          "unit": "rad/s",
+          "expected": 2500,
+          "method": "1/√(0,04 × 0,000004) = 2500."
+        },
+        {
+          "label": "Résistance critique",
+          "unit": "Ω",
+          "expected": 200,
+          "method": "2√(0,04/0,000004) = 200."
+        },
+        {
+          "label": "Q critique",
+          "unit": "",
+          "expected": 0.5,
+          "method": "100/200 = 0,5."
+        }
+      ]
+    },
+    {
+      "title": "Transfert LC",
+      "task": "Un condensateur de 20 µF chargé à 10 V se décharge dans 50 mH sans pertes, à courant initial nul.",
+      "hints": [
+        "Conservez le stock initial.",
+        "Au maximum de courant, toute l’énergie est magnétique."
+      ],
+      "parts": [
+        {
+          "label": "Énergie totale",
+          "unit": "J",
+          "expected": 0.001,
+          "method": "20 µF × 100/2 = 1 mJ."
+        },
+        {
+          "label": "Courant maximal",
+          "unit": "A",
+          "expected": 0.2,
+          "method": "√(2 × 0,001/0,05) = 0,2."
+        },
+        {
+          "label": "Pulsation propre",
+          "unit": "rad/s",
+          "expected": 1000,
+          "method": "1/√(0,05 × 20 × 10⁻⁶) = 1000."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      6,
+      30,
+      100,
+      10
+    ],
+    "task": "Observez les oscillations, puis réglez R à 0, 200 et 400 Ω.",
+    "answer": "À 0 Ω, les oscillations persistent. À 200 Ω, l’amortissement est critique. À 400 Ω, le retour apériodique est plus lent."
+  }
+}

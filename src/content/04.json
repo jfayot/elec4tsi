@@ -1,0 +1,366 @@
+{
+  "title": "Générateurs et modèle de Thévenin",
+  "subtitle": "Tension à vide, résistance interne et point de fonctionnement",
+  "subject": "Physique",
+  "prereq": "Loi d’Ohm et diviseurs",
+  "objective": "Identifier un modèle linéaire à partir de deux mesures puis prédire sa tension en charge.",
+  "lab": "source",
+  "skills": [
+    "Caractéristique",
+    "Charge",
+    "Identification"
+  ],
+  "pitfall": "Le courant de court-circuit est une extrapolation du modèle. Utilisez deux charges connues pour identifier une source réelle.",
+  "remember": "La chute interne rI explique la différence entre tension à vide et tension utile.",
+  "lesson": "**Lire une caractéristique**\n\nPour un courant I sortant de la borne positive, $U=E-rI$. E est la tension à vide et la pente de la droite vaut −r.\n\n**Brancher un récepteur**\n\nAvec une charge R, l’égalité $RI=E-rI$ conduit à $I=E/(R+r)$ puis $U=ER/(R+r)$.\n\n**Identifier les paramètres**\n\nÀ partir de deux points, $r=(U_1-U_2)/(I_2-I_1)$ et $E=U_1+rI_1$.\n\n**Mesurer sans trop perturber**\n\nUn appareil de résistance d’entrée très supérieure à r donne une tension proche de E.",
+  "questions": [
+    {
+      "prompt": "Quelle est la pente de U(I) ?",
+      "options": [
+        "E",
+        "E/r",
+        "−r"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "À vide I est nul.",
+        "La droite coupe l’axe des courants pour E = rI.",
+        "U baisse de r volts par ampère."
+      ]
+    },
+    {
+      "prompt": "Pour R nulle, quelle tension théorique aux bornes ?",
+      "options": [
+        "E/2",
+        "E",
+        "0 V"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Les résistances sont égales.",
+        "La chute interne tend vers zéro.",
+        "Les bornes sont au même potentiel."
+      ]
+    },
+    {
+      "prompt": "Quelle mesure donne directement E ?",
+      "options": [
+        "Opposé de la pente U(I)",
+        "Tension à vide",
+        "U/I"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "La différence de tension se divise par la variation de courant.",
+        "Le courant est nul.",
+        "La loi d’Ohm s’applique à la charge."
+      ]
+    },
+    {
+      "prompt": "Quel élément idéal impose une tension ?",
+      "options": [
+        "Source de tension",
+        "Résistance interne",
+        "Source de courant"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Sa tension reste fixée.",
+        "Elle traduit les pertes de tension.",
+        "Son débit reste fixé."
+      ]
+    },
+    {
+      "prompt": "Pour E = 10 V et r = 10 Ω, que vaut U à 0,5 A ?",
+      "options": [
+        "5 V",
+        "9 V",
+        "8 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La perte vaut 5 V.",
+        "La perte vaut 1 V.",
+        "La perte vaut 2 V."
+      ]
+    },
+    {
+      "prompt": "Quel courant théorique annule U ?",
+      "options": [
+        "E",
+        "E/r",
+        "−r"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "À vide I est nul.",
+        "La droite coupe l’axe des courants pour E = rI.",
+        "U baisse de r volts par ampère."
+      ]
+    },
+    {
+      "prompt": "Pour R = r, quelle tension sur la charge ?",
+      "options": [
+        "0 V",
+        "E/2",
+        "E"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Les bornes sont au même potentiel.",
+        "Les résistances sont égales.",
+        "La chute interne tend vers zéro."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur donne r ?",
+      "options": [
+        "Opposé de la pente U(I)",
+        "Tension à vide",
+        "U/I"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "La différence de tension se divise par la variation de courant.",
+        "Le courant est nul.",
+        "La loi d’Ohm s’applique à la charge."
+      ]
+    },
+    {
+      "prompt": "Quel élément idéal impose une intensité ?",
+      "options": [
+        "Résistance interne",
+        "Source de tension",
+        "Source de courant"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Elle traduit les pertes de tension.",
+        "Sa tension reste fixée.",
+        "Son débit reste fixé."
+      ]
+    },
+    {
+      "prompt": "Pour E = 10 V et r = 10 Ω, que vaut U à 0,1 A ?",
+      "options": [
+        "9 V",
+        "5 V",
+        "8 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La perte vaut 1 V.",
+        "La perte vaut 5 V.",
+        "La perte vaut 2 V."
+      ]
+    },
+    {
+      "prompt": "Quelle est l’ordonnée à l’origine de U(I) ?",
+      "options": [
+        "E",
+        "E/r",
+        "−r"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "À vide I est nul.",
+        "La droite coupe l’axe des courants pour E = rI.",
+        "U baisse de r volts par ampère."
+      ]
+    },
+    {
+      "prompt": "Pour R infinie, quelle tension limite ?",
+      "options": [
+        "E/2",
+        "0 V",
+        "E"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Les résistances sont égales.",
+        "Les bornes sont au même potentiel.",
+        "La chute interne tend vers zéro."
+      ]
+    },
+    {
+      "prompt": "Quelle mesure donne R en charge ohmique ?",
+      "options": [
+        "Tension à vide",
+        "U/I",
+        "Opposé de la pente U(I)"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Le courant est nul.",
+        "La loi d’Ohm s’applique à la charge.",
+        "La différence de tension se divise par la variation de courant."
+      ]
+    },
+    {
+      "prompt": "Quel élément est en série avec E dans le modèle ?",
+      "options": [
+        "Source de tension",
+        "Résistance interne",
+        "Source de courant"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Sa tension reste fixée.",
+        "Elle traduit les pertes de tension.",
+        "Son débit reste fixé."
+      ]
+    },
+    {
+      "prompt": "Pour E = 10 V et r = 10 Ω, que vaut U à 0,2 A ?",
+      "options": [
+        "8 V",
+        "9 V",
+        "5 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La perte vaut 2 V.",
+        "La perte vaut 1 V.",
+        "La perte vaut 5 V."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Sortie de GBF",
+      "task": "E = 8 V, r = 50 Ω et R = 150 Ω.",
+      "hints": [
+        "Le même courant traverse r et R.",
+        "Soustrayez la chute interne."
+      ],
+      "parts": [
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.04,
+          "method": "8/(150 + 50) = 0,04."
+        },
+        {
+          "label": "Chute interne",
+          "unit": "V",
+          "expected": 2,
+          "method": "50 × 0,04 = 2."
+        },
+        {
+          "label": "Sortie",
+          "unit": "V",
+          "expected": 6,
+          "method": "8 − 2 = 6."
+        }
+      ]
+    },
+    {
+      "title": "Deux relevés",
+      "task": "On lit 11 V à 0,5 A puis 9 V à 1,5 A. On connecte ensuite 4 Ω.",
+      "hints": [
+        "Utilisez la pente.",
+        "Extrapolez à I nul."
+      ],
+      "parts": [
+        {
+          "label": "Résistance interne",
+          "unit": "Ω",
+          "expected": 2,
+          "method": "(11 − 9)/(1,5 − 0,5) = 2."
+        },
+        {
+          "label": "Tension à vide",
+          "unit": "V",
+          "expected": 12,
+          "method": "11 + 2 × 0,5 = 12."
+        },
+        {
+          "label": "Nouveau courant",
+          "unit": "A",
+          "expected": 2,
+          "method": "12/(4 + 2) = 2."
+        }
+      ]
+    },
+    {
+      "title": "Capteur chargé",
+      "task": "Un capteur de tension à vide 5 V et de résistance de sortie 1 kΩ alimente 9 kΩ.",
+      "hints": [
+        "Additionnez r et R.",
+        "Rapportez la perte à E pour le pourcentage."
+      ],
+      "parts": [
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.0005,
+          "method": "5/10000 = 0,5 mA."
+        },
+        {
+          "label": "Tension lue",
+          "unit": "V",
+          "expected": 4.5,
+          "method": "9000 × 0,0005 = 4,5."
+        },
+        {
+          "label": "Perte relative en pourcentage",
+          "unit": "%",
+          "expected": 10,
+          "method": "100 × (5 − 4,5)/5 = 10."
+        }
+      ]
+    },
+    {
+      "title": "Pile linéaire",
+      "task": "Une pile donne 6 V à vide et 5 V sous 0,25 A. On branche ensuite 8 Ω.",
+      "hints": [
+        "La chute interne vaut 1 V au premier point.",
+        "Calculez le nouveau courant."
+      ],
+      "parts": [
+        {
+          "label": "Résistance interne",
+          "unit": "Ω",
+          "expected": 4,
+          "method": "1/0,25 = 4."
+        },
+        {
+          "label": "Courant sous 8 Ω",
+          "unit": "A",
+          "expected": 0.5,
+          "method": "6/(4 + 8) = 0,5."
+        },
+        {
+          "label": "Tension utile",
+          "unit": "V",
+          "expected": 4,
+          "method": "8 × 0,5 = 4."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      8,
+      50,
+      150
+    ],
+    "task": "Ramenez la charge à 50 Ω. Comment évolue la tension utile ?",
+    "answer": "Elle passe de 6 à 4 V. Avec une charge égale à la résistance interne, la chute interne vaut la moitié de la tension à vide."
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "title": "Résistances et diviseurs",
+  "subtitle": "Série, parallèle et influence de la charge",
+  "subject": "Physique",
+  "prereq": "Lois de Kirchhoff",
+  "objective": "Réduire un réseau résistif et prévoir une tension de sortie ou un courant de branche.",
+  "lab": "series",
+  "skills": [
+    "Série",
+    "Parallèle",
+    "Diviseurs"
+  ],
+  "pitfall": "Un voltmètre réel en parallèle modifie la résistance de la branche mesurée.",
+  "remember": "Pour une tension, pondérez par la résistance de sortie. Pour un courant, pondérez par la conductance.",
+  "lesson": "**En série**\n\nLe courant commun donne $U=R_1I+R_2I$. La résistance équivalente est donc $R_1+R_2$.\n\n**En dérivation**\n\nLes courants s’ajoutent sous la tension commune. D’où $1/R_{eq}=1/R_1+1/R_2$.\n\n**Prélever une fraction**\n\nSur deux résistances en série, $U_2=E R_2/(R_1+R_2)$. En parallèle, $I_1=I R_2/(R_1+R_2)$.\n\n**Charger le pont**\n\nSi une charge est branchée sur R₂, remplacez R₂ par son équivalent en parallèle avec cette charge.",
+  "questions": [
+    {
+      "prompt": "Deux résistances R en série donnent quoi ?",
+      "options": [
+        "R",
+        "R/2",
+        "2R"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le fil ajoute zéro ohm.",
+        "La conductance double.",
+        "Les résistances s’ajoutent."
+      ]
+    },
+    {
+      "prompt": "Quelle relation donne le courant dans R ?",
+      "options": [
+        "RI",
+        "1/R",
+        "U/R"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le produit est en volts.",
+        "La conductance est l’inverse de la résistance.",
+        "La loi d’Ohm donne I = U/R."
+      ]
+    },
+    {
+      "prompt": "Deux résistances égales en série. Quelle fraction sur la première ?",
+      "options": [
+        "1/2",
+        "2/3",
+        "1/3"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "La symétrie partage la tension.",
+        "R₂ représente deux parts sur trois.",
+        "La branche la plus résistante prend une part."
+      ]
+    },
+    {
+      "prompt": "Sous 6 V, quel courant dans 300 Ω ?",
+      "options": [
+        "20 mA",
+        "30 mA",
+        "60 mA"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "6/300 = 0,02 A.",
+        "6/200 = 0,03 A.",
+        "6/100 = 0,06 A."
+      ]
+    },
+    {
+      "prompt": "Si on ajoute une résistance positive en série, que fait la résistance équivalente ?",
+      "options": [
+        "Elle reste constante",
+        "Elle augmente",
+        "Elle baisse"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Elle dépend des composants.",
+        "La somme augmente.",
+        "Un chemin supplémentaire augmente la conductance."
+      ]
+    },
+    {
+      "prompt": "Deux résistances R en parallèle donnent quoi ?",
+      "options": [
+        "R",
+        "R/2",
+        "2R"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le fil ajoute zéro ohm.",
+        "La conductance double.",
+        "Les résistances s’ajoutent."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne la tension en convention récepteur ?",
+      "options": [
+        "U/R",
+        "1/R",
+        "RI"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "La loi d’Ohm donne I = U/R.",
+        "La conductance est l’inverse de la résistance.",
+        "Le produit est en volts."
+      ]
+    },
+    {
+      "prompt": "R₂ = 2R₁. Quelle fraction de E sur R₂ en série ?",
+      "options": [
+        "2/3",
+        "1/2",
+        "1/3"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "R₂ représente deux parts sur trois.",
+        "La symétrie partage la tension.",
+        "La branche la plus résistante prend une part."
+      ]
+    },
+    {
+      "prompt": "Sous 6 V, quel courant dans 100 Ω ?",
+      "options": [
+        "30 mA",
+        "60 mA",
+        "20 mA"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "6/200 = 0,03 A.",
+        "6/100 = 0,06 A.",
+        "6/300 = 0,02 A."
+      ]
+    },
+    {
+      "prompt": "Si on double seulement la source idéale, que fait la résistance équivalente linéaire ?",
+      "options": [
+        "Elle baisse",
+        "Elle augmente",
+        "Elle reste constante"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Un chemin supplémentaire augmente la conductance.",
+        "La somme augmente.",
+        "Elle dépend des composants."
+      ]
+    },
+    {
+      "prompt": "Une résistance R en série avec un fil idéal donne quoi ?",
+      "options": [
+        "R/2",
+        "R",
+        "2R"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La conductance double.",
+        "Le fil ajoute zéro ohm.",
+        "Les résistances s’ajoutent."
+      ]
+    },
+    {
+      "prompt": "Quelle relation définit la conductance ?",
+      "options": [
+        "RI",
+        "1/R",
+        "U/R"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le produit est en volts.",
+        "La conductance est l’inverse de la résistance.",
+        "La loi d’Ohm donne I = U/R."
+      ]
+    },
+    {
+      "prompt": "R₂ = 2R₁. Quelle fraction du courant total dans R₂ en parallèle ?",
+      "options": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "La branche la plus résistante prend une part.",
+        "La symétrie partage la tension.",
+        "R₂ représente deux parts sur trois."
+      ]
+    },
+    {
+      "prompt": "Sous 6 V, quel courant dans 200 Ω ?",
+      "options": [
+        "60 mA",
+        "20 mA",
+        "30 mA"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "6/100 = 0,06 A.",
+        "6/300 = 0,02 A.",
+        "6/200 = 0,03 A."
+      ]
+    },
+    {
+      "prompt": "Si on ajoute une résistance finie en parallèle, que fait la résistance équivalente positive ?",
+      "options": [
+        "Elle augmente",
+        "Elle reste constante",
+        "Elle baisse"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "La somme augmente.",
+        "Elle dépend des composants.",
+        "Un chemin supplémentaire augmente la conductance."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Pont à vide",
+      "task": "R₁ = 1 kΩ et R₂ = 2 kΩ en série sous 12 V. Sortie sur R₂.",
+      "hints": [
+        "Additionnez les résistances.",
+        "Appliquez U₂ = R₂I."
+      ],
+      "parts": [
+        {
+          "label": "Résistance totale",
+          "unit": "Ω",
+          "expected": 3000,
+          "method": "R = 1000 + 2000."
+        },
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.004,
+          "method": "I = 12/3000."
+        },
+        {
+          "label": "Sortie",
+          "unit": "V",
+          "expected": 8,
+          "method": "U₂ = 2000 × 0,004."
+        }
+      ]
+    },
+    {
+      "title": "Pont chargé",
+      "task": "Un pont de deux résistances de 600 Ω sous 9 V est chargé par 600 Ω en parallèle sur la seconde.",
+      "hints": [
+        "Réduisez la branche basse.",
+        "Utilisez le diviseur modifié."
+      ],
+      "parts": [
+        {
+          "label": "Branche basse",
+          "unit": "Ω",
+          "expected": 300,
+          "method": "600/2 = 300."
+        },
+        {
+          "label": "Résistance totale",
+          "unit": "Ω",
+          "expected": 900,
+          "method": "600 + 300 = 900."
+        },
+        {
+          "label": "Sortie",
+          "unit": "V",
+          "expected": 3,
+          "method": "9 × 300/900 = 3."
+        }
+      ]
+    },
+    {
+      "title": "Partage du courant",
+      "task": "150 Ω et 300 Ω en parallèle reçoivent ensemble 90 mA.",
+      "hints": [
+        "Calculez le produit sur la somme.",
+        "Déduisez la tension commune."
+      ],
+      "parts": [
+        {
+          "label": "Résistance équivalente",
+          "unit": "Ω",
+          "expected": 100,
+          "method": "150 × 300/450 = 100."
+        },
+        {
+          "label": "Tension",
+          "unit": "V",
+          "expected": 9,
+          "method": "100 × 0,09 = 9."
+        },
+        {
+          "label": "Courant dans 150 Ω",
+          "unit": "A",
+          "expected": 0.06,
+          "method": "9/150 = 60 mA."
+        }
+      ]
+    },
+    {
+      "title": "Dimensionnement",
+      "task": "Un pont à vide doit fournir 3 V sur R₂ à partir de 15 V avec un courant de 2 mA.",
+      "hints": [
+        "La résistance totale fixe le courant.",
+        "R₂ fixe la tension de sortie."
+      ],
+      "parts": [
+        {
+          "label": "Résistance totale",
+          "unit": "Ω",
+          "expected": 7500,
+          "method": "15/0,002 = 7500."
+        },
+        {
+          "label": "R₂",
+          "unit": "Ω",
+          "expected": 1500,
+          "method": "3/0,002 = 1500."
+        },
+        {
+          "label": "R₁",
+          "unit": "Ω",
+          "expected": 6000,
+          "method": "7500 − 1500 = 6000."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      9,
+      100,
+      200
+    ],
+    "task": "Réglez R₂ pour obtenir 4,5 V en sortie sans toucher à la source ni à R₁.",
+    "answer": "Il faut ramener R₂ à 100 Ω. Les deux résistances égales se partagent les 9 V."
+  }
+}

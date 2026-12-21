@@ -1,0 +1,367 @@
+{
+  "title": "Chaînes de puissance et d’information",
+  "subtitle": "Du capteur à l’actionneur dans un système asservi",
+  "subject": "SII",
+  "prereq": "Bilan de puissance et unités",
+  "objective": "Lire l’architecture d’un système motorisé et distinguer l’énergie transmise de l’information de commande.",
+  "lab": "motor",
+  "skills": [
+    "Fonctions",
+    "Flux",
+    "Boucle fermée"
+  ],
+  "pitfall": "Une consigne et une mesure doivent être exprimées dans la même unité avant la comparaison.",
+  "remember": "Suivez séparément le chemin de l’énergie et celui des signaux, puis repérez leurs interactions.",
+  "lesson": "**Décomposer un entraînement**\n\nDans un axe motorisé, la batterie alimente, le variateur module, le moteur convertit et le réducteur transmet.\n\n**Identifier les flux**\n\nLa puissance électrique instantanée vaut $ui$. En rotation la puissance mécanique vaut $C_m\\Omega$ avec le couple en N·m et la vitesse en rad/s.\n\n**Lire le retour**\n\nUn capteur acquiert, la carte traite, une interface communique. Le comparateur forme $\\varepsilon=c-m$ avec c la consigne et m la mesure adaptée.\n\n**Contrôler la cohérence**\n\nEn régime établi les rendements successifs se multiplient. Deux étages à 90 % transmettent ensemble 81 % de la puissance initiale.",
+  "questions": [
+    {
+      "prompt": "Qui module l’énergie fournie au moteur ?",
+      "options": [
+        "Moteur",
+        "Réducteur",
+        "Variateur"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Il produit un couple mécanique.",
+        "Il assure une transmission mécanique.",
+        "Il adapte l’alimentation à la commande."
+      ]
+    },
+    {
+      "prompt": "Quel produit représente la puissance en translation colinéaire ?",
+      "options": [
+        "Force × vitesse",
+        "Couple × vitesse angulaire",
+        "ui"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La force agit dans la direction du mouvement.",
+        "Les radians par seconde sont requis.",
+        "Le produit volt ampère donne ici la puissance instantanée."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur donne la cible ?",
+      "options": [
+        "Consigne",
+        "Mesure",
+        "Écart"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Elle exprime le résultat souhaité.",
+        "Elle représente la sortie observée.",
+        "La mesure adaptée est retranchée à la consigne."
+      ]
+    },
+    {
+      "prompt": "Quel composant calcule l’ordre ?",
+      "options": [
+        "Batterie",
+        "Carte de commande",
+        "Codeur"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Elle alimente la chaîne de puissance.",
+        "Elle traite les informations.",
+        "Le déplacement est converti en information."
+      ]
+    },
+    {
+      "prompt": "Quelle unité exprime une puissance ?",
+      "options": [
+        "N·m",
+        "W",
+        "rad/s"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "C’est un moment de force.",
+        "Un watt est un joule par seconde.",
+        "Un angle est rapporté au temps."
+      ]
+    },
+    {
+      "prompt": "Qui adapte couple et vitesse par engrenages ?",
+      "options": [
+        "Variateur",
+        "Moteur",
+        "Réducteur"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Il adapte l’alimentation à la commande.",
+        "Il produit un couple mécanique.",
+        "Il assure une transmission mécanique."
+      ]
+    },
+    {
+      "prompt": "Quel produit représente la puissance électrique ?",
+      "options": [
+        "Force × vitesse",
+        "ui",
+        "Couple × vitesse angulaire"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "La force agit dans la direction du mouvement.",
+        "Le produit volt ampère donne ici la puissance instantanée.",
+        "Les radians par seconde sont requis."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur provient de la chaîne de retour ?",
+      "options": [
+        "Mesure",
+        "Consigne",
+        "Écart"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Elle représente la sortie observée.",
+        "Elle exprime le résultat souhaité.",
+        "La mesure adaptée est retranchée à la consigne."
+      ]
+    },
+    {
+      "prompt": "Quel composant stocke l’énergie électrochimique ?",
+      "options": [
+        "Batterie",
+        "Carte de commande",
+        "Codeur"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Elle alimente la chaîne de puissance.",
+        "Elle traite les informations.",
+        "Le déplacement est converti en information."
+      ]
+    },
+    {
+      "prompt": "Quelle unité exprime un couple ?",
+      "options": [
+        "rad/s",
+        "W",
+        "N·m"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Un angle est rapporté au temps.",
+        "Un watt est un joule par seconde.",
+        "C’est un moment de force."
+      ]
+    },
+    {
+      "prompt": "Qui convertit l’électricité en rotation ?",
+      "options": [
+        "Réducteur",
+        "Moteur",
+        "Variateur"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Il assure une transmission mécanique.",
+        "Il produit un couple mécanique.",
+        "Il adapte l’alimentation à la commande."
+      ]
+    },
+    {
+      "prompt": "Quel produit représente la puissance en rotation ?",
+      "options": [
+        "ui",
+        "Force × vitesse",
+        "Couple × vitesse angulaire"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le produit volt ampère donne ici la puissance instantanée.",
+        "La force agit dans la direction du mouvement.",
+        "Les radians par seconde sont requis."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur est formée par soustraction au comparateur ?",
+      "options": [
+        "Consigne",
+        "Écart",
+        "Mesure"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Elle exprime le résultat souhaité.",
+        "La mesure adaptée est retranchée à la consigne.",
+        "Elle représente la sortie observée."
+      ]
+    },
+    {
+      "prompt": "Quel composant acquiert la position ?",
+      "options": [
+        "Codeur",
+        "Carte de commande",
+        "Batterie"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le déplacement est converti en information.",
+        "Elle traite les informations.",
+        "Elle alimente la chaîne de puissance."
+      ]
+    },
+    {
+      "prompt": "Quelle unité exprime une vitesse angulaire SI ?",
+      "options": [
+        "rad/s",
+        "N·m",
+        "W"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Un angle est rapporté au temps.",
+        "C’est un moment de force.",
+        "Un watt est un joule par seconde."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Treuil",
+      "task": "Un treuil absorbe 4 A sous 24 V. Son rendement global vaut 75 %.",
+      "hints": [
+        "Calculez l’entrée.",
+        "Le solde correspond aux pertes en régime établi."
+      ],
+      "parts": [
+        {
+          "label": "Puissance absorbée",
+          "unit": "W",
+          "expected": 96,
+          "method": "24 × 4 = 96."
+        },
+        {
+          "label": "Puissance utile",
+          "unit": "W",
+          "expected": 72,
+          "method": "0,75 × 96 = 72."
+        },
+        {
+          "label": "Pertes",
+          "unit": "W",
+          "expected": 24,
+          "method": "96 − 72 = 24."
+        }
+      ]
+    },
+    {
+      "title": "Réducteur idéal",
+      "task": "Un arbre à 1200 tr/min délivre 0,4 N·m. La vitesse est divisée par 4 sans pertes.",
+      "hints": [
+        "Convertissez les tours par minute.",
+        "Conservez la puissance."
+      ],
+      "parts": [
+        {
+          "label": "Vitesse angulaire d’entrée",
+          "unit": "rad/s",
+          "expected": 125.6637,
+          "method": "1200 × 2π/60 = 40π."
+        },
+        {
+          "label": "Puissance transmise",
+          "unit": "W",
+          "expected": 50.2655,
+          "method": "0,4 × 40π = 16π."
+        },
+        {
+          "label": "Couple de sortie",
+          "unit": "N·m",
+          "expected": 1.6,
+          "method": "4 × 0,4 = 1,6."
+        }
+      ]
+    },
+    {
+      "title": "Retour de vitesse",
+      "task": "La consigne est de 500 tr/min, la vitesse mesurée de 460 tr/min. Les deux sont converties à 5 mV par tr/min.",
+      "hints": [
+        "Convertissez les deux vitesses en volts.",
+        "Retranchez la mesure à la consigne."
+      ],
+      "parts": [
+        {
+          "label": "Tension de consigne",
+          "unit": "V",
+          "expected": 2.5,
+          "method": "500 × 0,005 = 2,5."
+        },
+        {
+          "label": "Retour",
+          "unit": "V",
+          "expected": 2.3,
+          "method": "460 × 0,005 = 2,3."
+        },
+        {
+          "label": "Écart",
+          "unit": "V",
+          "expected": 0.2,
+          "method": "2,5 − 2,3 = 0,2."
+        }
+      ]
+    },
+    {
+      "title": "Deux étages",
+      "task": "Un variateur reçoit 200 W et transmet 90 % au moteur dont le rendement est de 80 %.",
+      "hints": [
+        "Procédez étage par étage.",
+        "Multipliez les rendements."
+      ],
+      "parts": [
+        {
+          "label": "Entrée moteur",
+          "unit": "W",
+          "expected": 180,
+          "method": "0,9 × 200 = 180."
+        },
+        {
+          "label": "Sortie mécanique",
+          "unit": "W",
+          "expected": 144,
+          "method": "0,8 × 180 = 144."
+        },
+        {
+          "label": "Rendement global en pourcentage",
+          "unit": "%",
+          "expected": 72,
+          "method": "100 × 0,9 × 0,8 = 72."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      12,
+      2,
+      0.1,
+      80
+    ],
+    "task": "Mesurez le courant et le couple. Comparez les puissances électrique et mécanique à 80 rad/s.",
+    "answer": "La source fournit 12 × 2 = 24 W. L’arbre idéal reçoit 0,2 × 80 = 16 W. Les 8 W restants chauffent l’induit."
+  }
+}

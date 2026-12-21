@@ -1,0 +1,377 @@
+{
+  "title": "Induction électromagnétique",
+  "subtitle": "Flux orienté, loi de Faraday et loi de Lenz",
+  "subject": "Physique",
+  "prereq": "Champ magnétique, dérivation et conventions",
+  "objective": "Prévoir le signe de la force électromotrice induite et l’évolution du courant dans une boucle.",
+  "lab": "flux",
+  "skills": [
+    "Flux",
+    "Faraday",
+    "Lenz"
+  ],
+  "pitfall": "Le courant induit s’oppose à la variation du flux. Lors d’une diminution, il tend à renforcer le champ initial.",
+  "remember": "Fixez l’orientation du contour et de la normale avant de dériver le flux.",
+  "lesson": "**Orienter la surface**\n\nPour N spires planes identiques en champ uniforme, le flux lié est $\\Phi=NBS\\cos\\theta$. L’angle est pris entre B et la normale orientée à la surface.\n\n**Dériver le flux**\n\nDans le sens positif choisi, la force électromotrice induite vaut $e=-\\mathrm d\\Phi/\\mathrm dt$. Une variation d’un weber par seconde correspond à un volt en module.\n\n**Prévoir le courant**\n\nPour une boucle fermée de résistance R et d’inductance négligeable, $i=e/R$. En circuit ouvert, une f.é.m. peut exister sans courant.\n\n**Comprendre l’alternateur**\n\nSi $\\theta=\\omega t$, le flux vaut $NBS\\cos(\\omega t)$ et $e=NBS\\omega\\sin(\\omega t)$.",
+  "questions": [
+    {
+      "prompt": "Quel flux pour une spire de normale parallèle de même sens que B ?",
+      "options": [
+        "−BS",
+        "BS",
+        "Zéro"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le cosinus vaut −1.",
+        "Le cosinus vaut un.",
+        "La normale est perpendiculaire à B."
+      ]
+    },
+    {
+      "prompt": "Que vaut e pour un flux décroissant de 2 Wb/s ?",
+      "options": [
+        "2 V",
+        "−2 V",
+        "0 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La dérivée est négative.",
+        "Faraday impose le signe moins.",
+        "La dérivée est nulle."
+      ]
+    },
+    {
+      "prompt": "À flux fixe après extinction du courant, quel pôle induit subsiste ?",
+      "options": [
+        "Sud",
+        "Nord",
+        "Aucun"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "La boucle tend à retenir l’aimant.",
+        "La boucle s’oppose à l’approche.",
+        "Une boucle résistive ne maintient pas le courant."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur s’exprime en webers ?",
+      "options": [
+        "Force électromotrice",
+        "Champ B",
+        "Flux"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Un volt vaut un weber par seconde.",
+        "Le tesla est l’unité de B.",
+        "Un weber vaut un tesla mètre carré."
+      ]
+    },
+    {
+      "prompt": "Pour un flux Φ₀ cos(ωt), que vaut e à T/4 ?",
+      "options": [
+        "ωΦ₀",
+        "−ωΦ₀",
+        "0"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Le sinus vaut un.",
+        "Le sinus vaut −1.",
+        "Le flux est maximal."
+      ]
+    },
+    {
+      "prompt": "Quel flux pour une normale opposée à B ?",
+      "options": [
+        "−BS",
+        "Zéro",
+        "BS"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le cosinus vaut −1.",
+        "La normale est perpendiculaire à B.",
+        "Le cosinus vaut un."
+      ]
+    },
+    {
+      "prompt": "Que vaut e si le flux reste constant ?",
+      "options": [
+        "2 V",
+        "−2 V",
+        "0 V"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "La dérivée est négative.",
+        "Faraday impose le signe moins.",
+        "La dérivée est nulle."
+      ]
+    },
+    {
+      "prompt": "Vu de l’aimant, quelle face présente une boucle à l’approche d’un nord ?",
+      "options": [
+        "Aucun",
+        "Nord",
+        "Sud"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Une boucle résistive ne maintient pas le courant.",
+        "La boucle s’oppose à l’approche.",
+        "La boucle tend à retenir l’aimant."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur s’exprime en volts ?",
+      "options": [
+        "Force électromotrice",
+        "Flux",
+        "Champ B"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Un volt vaut un weber par seconde.",
+        "Un weber vaut un tesla mètre carré.",
+        "Le tesla est l’unité de B."
+      ]
+    },
+    {
+      "prompt": "Pour un flux Φ₀ cos(ωt), que vaut e à 3T/4 ?",
+      "options": [
+        "0",
+        "−ωΦ₀",
+        "ωΦ₀"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le flux est maximal.",
+        "Le sinus vaut −1.",
+        "Le sinus vaut un."
+      ]
+    },
+    {
+      "prompt": "Quel flux pour le champ dans le plan de la spire ?",
+      "options": [
+        "−BS",
+        "Zéro",
+        "BS"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le cosinus vaut −1.",
+        "La normale est perpendiculaire à B.",
+        "Le cosinus vaut un."
+      ]
+    },
+    {
+      "prompt": "Que vaut e pour un flux croissant de 2 Wb/s ?",
+      "options": [
+        "0 V",
+        "−2 V",
+        "2 V"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "La dérivée est nulle.",
+        "Faraday impose le signe moins.",
+        "La dérivée est négative."
+      ]
+    },
+    {
+      "prompt": "Vu de l’aimant, quelle face présente la boucle quand le nord s’éloigne ?",
+      "options": [
+        "Nord",
+        "Aucun",
+        "Sud"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "La boucle s’oppose à l’approche.",
+        "Une boucle résistive ne maintient pas le courant.",
+        "La boucle tend à retenir l’aimant."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur s’exprime en teslas ?",
+      "options": [
+        "Force électromotrice",
+        "Flux",
+        "Champ B"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Un volt vaut un weber par seconde.",
+        "Un weber vaut un tesla mètre carré.",
+        "Le tesla est l’unité de B."
+      ]
+    },
+    {
+      "prompt": "Pour un flux Φ₀ cos(ωt), que vaut e à t = 0 ?",
+      "options": [
+        "0",
+        "−ωΦ₀",
+        "ωΦ₀"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Le flux est maximal.",
+        "Le sinus vaut −1.",
+        "Le sinus vaut un."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Rampe de champ",
+      "task": "Une spire de 50 cm² voit un champ normal positif passer de 0 à 0,4 T en 20 ms de façon linéaire.",
+      "hints": [
+        "Convertissez la surface.",
+        "Dérivez le flux orienté."
+      ],
+      "parts": [
+        {
+          "label": "Surface",
+          "unit": "m²",
+          "expected": 0.005,
+          "method": "50 × 10⁻⁴ = 0,005."
+        },
+        {
+          "label": "Flux final",
+          "unit": "Wb",
+          "expected": 0.002,
+          "method": "0,005 × 0,4 = 0,002."
+        },
+        {
+          "label": "F.é.m. pendant la rampe",
+          "unit": "V",
+          "expected": -0.1,
+          "method": "−0,002/0,02 = −0,1."
+        }
+      ]
+    },
+    {
+      "title": "Alternateur",
+      "task": "100 spires de 10 cm² tournent à 50 Hz sous 0,2 T. La normale tourne dans un plan contenant le champ.",
+      "hints": [
+        "L’amplitude du flux lié vaut NBS.",
+        "La dérivation multiplie l’amplitude par ω."
+      ],
+      "parts": [
+        {
+          "label": "Flux lié maximal",
+          "unit": "Wb",
+          "expected": 0.02,
+          "method": "100 × 0,001 × 0,2 = 0,02."
+        },
+        {
+          "label": "Pulsation",
+          "unit": "rad/s",
+          "expected": 314.159,
+          "method": "2π × 50 ≈ 314."
+        },
+        {
+          "label": "F.é.m. maximale",
+          "unit": "V",
+          "expected": 6.283185,
+          "method": "0,02 × 100π ≈ 6,28."
+        }
+      ],
+      "trace": {
+        "experiment": "flux",
+        "params": [
+          200,
+          10,
+          50,
+          100
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Disparition du flux",
+      "task": "Dans une boucle de 4 Ω d’inductance négligeable, le flux positif passe linéairement de 12 mWb à zéro en 3 ms.",
+      "hints": [
+        "Conservez le signe de la variation.",
+        "Utilisez e = Ri."
+      ],
+      "parts": [
+        {
+          "label": "Variation de flux",
+          "unit": "Wb",
+          "expected": -0.012,
+          "method": "0 − 0,012 = −0,012."
+        },
+        {
+          "label": "F.é.m.",
+          "unit": "V",
+          "expected": 4,
+          "method": "−(−0,012)/0,003 = 4."
+        },
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 1,
+          "method": "4/4 = 1."
+        }
+      ]
+    },
+    {
+      "title": "Pivotement",
+      "task": "Une bobine de 20 spires de 0,01 m² sous 0,5 T tourne de 0° à 60° entre la normale et le champ en 0,1 s.",
+      "hints": [
+        "Le flux inclut le nombre de spires.",
+        "Utilisez la variation totale pour la moyenne."
+      ],
+      "parts": [
+        {
+          "label": "Flux lié initial",
+          "unit": "Wb",
+          "expected": 0.1,
+          "method": "20 × 0,01 × 0,5 = 0,1."
+        },
+        {
+          "label": "Flux lié final",
+          "unit": "Wb",
+          "expected": 0.05,
+          "method": "0,1 cos 60° = 0,05."
+        },
+        {
+          "label": "F.é.m. moyenne",
+          "unit": "V",
+          "expected": 0.5,
+          "method": "−(0,05 − 0,1)/0,1 = 0,5."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      200,
+      10,
+      50,
+      100
+    ],
+    "task": "Comparez les deux courbes à 0 et à 5 ms. À quel instant la f.é.m. est-elle maximale ?",
+    "answer": "À 0 ms le flux est maximal et la f.é.m. nulle. À 5 ms le flux traverse zéro en décroissant et la f.é.m. atteint environ 6,28 V."
+  }
+}

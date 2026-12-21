@@ -1,0 +1,375 @@
+{
+  "title": "Condensateur et circuit RC",
+  "subtitle": "Continuité, réponse à un échelon et décharge",
+  "subject": "Physique",
+  "prereq": "Équations différentielles du premier ordre",
+  "objective": "Calculer et mesurer une constante de temps et prévoir la tension du condensateur après une commutation.",
+  "lab": "rc",
+  "skills": [
+    "Condensateur",
+    "Transitoire",
+    "Énergie"
+  ],
+  "pitfall": "La tension initiale ne vaut zéro que si le condensateur est déchargé.",
+  "remember": "Déterminez la tension initiale, la valeur finale et la résistance vue par le condensateur.",
+  "lesson": "**Relier charge et tension**\n\nEn convention récepteur $q=Cu_C$ sur l’armature positive de référence et $i=C\\,\\mathrm du_C/\\mathrm dt$.\n\n**Résoudre la maille**\n\nLa maille donne $RCu_C'+u_C=E$. En posant $y=u_C-E$, on obtient $y'=-y/(RC)$.\n\n**Mesurer et simuler**\n\nAprès τ, 63,2 % de la variation est accomplie. Après 5τ, il reste moins de 1 % de l’écart initial.\n\n**Suivre l’énergie**\n\nLa puissance $Cu_Cu_C'$ est la dérivée de $W_C=Cu_C^2/2$.",
+  "questions": [
+    {
+      "prompt": "Quelle relation donne i en convention récepteur ?",
+      "options": [
+        "Cu²/2",
+        "C du/dt",
+        "Cu"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "On intègre la puissance reçue.",
+        "On dérive la charge.",
+        "La capacité relie charge et tension."
+      ]
+    },
+    {
+      "prompt": "Quand la moitié de la montée est-elle atteinte ?",
+      "options": [
+        "τ",
+        "5τ",
+        "τ ln 2"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "L’écart restant vaut 1/e.",
+        "Il reste exp(−5) de l’écart.",
+        "L’exponentielle vaut alors 0,5."
+      ]
+    },
+    {
+      "prompt": "Si C double à tension fixe, que devient le stock ?",
+      "options": [
+        "Il double",
+        "Il quadruple",
+        "Il reste identique"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "W est proportionnelle à C.",
+        "La tension est au carré.",
+        "R change la durée."
+      ]
+    },
+    {
+      "prompt": "Que vaut son courant en continu établi ?",
+      "options": [
+        "Circuit ouvert",
+        "Zéro",
+        "Sa tension"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Il bloque le courant continu.",
+        "La tension est constante.",
+        "Un saut demanderait une impulsion de courant."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne le courant initial de charge depuis zéro ?",
+      "options": [
+        "E/(RC)",
+        "RC",
+        "E/R"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "La maille impose la dérivée initiale.",
+        "Ω × F donne des secondes.",
+        "La source est initialement aux bornes de R."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne l’énergie ?",
+      "options": [
+        "Cu",
+        "Cu²/2",
+        "C du/dt"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La capacité relie charge et tension.",
+        "On intègre la puissance reçue.",
+        "On dérive la charge."
+      ]
+    },
+    {
+      "prompt": "Quel temps correspond à 63,2 % de montée ?",
+      "options": [
+        "τ",
+        "τ ln 2",
+        "5τ"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "L’écart restant vaut 1/e.",
+        "L’exponentielle vaut alors 0,5.",
+        "Il reste exp(−5) de l’écart."
+      ]
+    },
+    {
+      "prompt": "Si U double à C fixe, que devient le stock ?",
+      "options": [
+        "Il double",
+        "Il quadruple",
+        "Il reste identique"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "W est proportionnelle à C.",
+        "La tension est au carré.",
+        "R change la durée."
+      ]
+    },
+    {
+      "prompt": "Quel est le modèle limite du condensateur en continu établi ?",
+      "options": [
+        "Sa tension",
+        "Zéro",
+        "Circuit ouvert"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Un saut demanderait une impulsion de courant.",
+        "La tension est constante.",
+        "Il bloque le courant continu."
+      ]
+    },
+    {
+      "prompt": "Quel produit vaut τ ?",
+      "options": [
+        "RC",
+        "E/R",
+        "E/(RC)"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Ω × F donne des secondes.",
+        "La source est initialement aux bornes de R.",
+        "La maille impose la dérivée initiale."
+      ]
+    },
+    {
+      "prompt": "Quelle relation donne q ?",
+      "options": [
+        "Cu²/2",
+        "C du/dt",
+        "Cu"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "On intègre la puissance reçue.",
+        "On dérive la charge.",
+        "La capacité relie charge et tension."
+      ]
+    },
+    {
+      "prompt": "Quand atteint-on environ 99,3 % de montée ?",
+      "options": [
+        "5τ",
+        "τ",
+        "τ ln 2"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Il reste exp(−5) de l’écart.",
+        "L’écart restant vaut 1/e.",
+        "L’exponentielle vaut alors 0,5."
+      ]
+    },
+    {
+      "prompt": "Si R double à C et tension finale fixes, que devient le stock final ?",
+      "options": [
+        "Il quadruple",
+        "Il double",
+        "Il reste identique"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "La tension est au carré.",
+        "W est proportionnelle à C.",
+        "R change la durée."
+      ]
+    },
+    {
+      "prompt": "Que conserve C à courant fini lors d’une commutation ?",
+      "options": [
+        "Zéro",
+        "Sa tension",
+        "Circuit ouvert"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La tension est constante.",
+        "Un saut demanderait une impulsion de courant.",
+        "Il bloque le courant continu."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne la pente initiale de charge depuis zéro ?",
+      "options": [
+        "E/R",
+        "E/(RC)",
+        "RC"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "La source est initialement aux bornes de R.",
+        "La maille impose la dérivée initiale.",
+        "Ω × F donne des secondes."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Temporisation",
+      "task": "R = 2 kΩ, C = 50 µF et E = 10 V. Le condensateur est déchargé.",
+      "hints": [
+        "Calculez RC en unités SI.",
+        "À τ, utilisez 1 − exp(−1)."
+      ],
+      "parts": [
+        {
+          "label": "Constante de temps",
+          "unit": "s",
+          "expected": 0.1,
+          "method": "2000 × 50 × 10⁻⁶ = 0,1."
+        },
+        {
+          "label": "Courant initial",
+          "unit": "A",
+          "expected": 0.005,
+          "method": "10/2000 = 0,005."
+        },
+        {
+          "label": "Tension à τ",
+          "unit": "V",
+          "expected": 6.3212056,
+          "method": "10 × (1 − exp(−1)) ≈ 6,32."
+        }
+      ],
+      "trace": {
+        "experiment": "rc",
+        "params": [
+          10,
+          2000,
+          50
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Décharge d’un flash",
+      "task": "C = 100 µF, U₀ = 12 V. Décharge dans 5 kΩ.",
+      "hints": [
+        "La valeur finale est nulle.",
+        "À 1 s, deux constantes de temps se sont écoulées."
+      ],
+      "parts": [
+        {
+          "label": "Constante de temps",
+          "unit": "s",
+          "expected": 0.5,
+          "method": "5000 × 0,0001 = 0,5."
+        },
+        {
+          "label": "Tension à 1 s",
+          "unit": "V",
+          "expected": 1.6240234,
+          "method": "12 exp(−2) ≈ 1,62."
+        },
+        {
+          "label": "Énergie initiale",
+          "unit": "J",
+          "expected": 0.0072,
+          "method": "0,0001 × 144/2 = 0,0072."
+        }
+      ]
+    },
+    {
+      "title": "Capacité inconnue",
+      "task": "Une charge depuis zéro sous 6 V à travers 1 kΩ atteint 63,2 % en 20 ms. Assimilez cet instant à τ.",
+      "hints": [
+        "Isolez C dans RC.",
+        "La charge finale vaut CE."
+      ],
+      "parts": [
+        {
+          "label": "Capacité",
+          "unit": "F",
+          "expected": 2e-05,
+          "method": "0,02/1000 = 20 µF."
+        },
+        {
+          "label": "Charge finale",
+          "unit": "C",
+          "expected": 0.00012,
+          "method": "20 µF × 6 = 120 µC."
+        },
+        {
+          "label": "Énergie finale",
+          "unit": "J",
+          "expected": 0.00036,
+          "method": "20 µF × 36/2 = 360 µJ."
+        }
+      ]
+    },
+    {
+      "title": "Changement de consigne",
+      "task": "La tension initiale de 2 V évolue vers 8 V avec R = 4 kΩ et C = 25 µF.",
+      "hints": [
+        "Utilisez l’écart initial à 8 V.",
+        "La tension initiale reste continue."
+      ],
+      "parts": [
+        {
+          "label": "Constante de temps",
+          "unit": "s",
+          "expected": 0.1,
+          "method": "4000 × 25 µF = 0,1 s."
+        },
+        {
+          "label": "Courant initial entrant",
+          "unit": "A",
+          "expected": 0.0015,
+          "method": "(8 − 2)/4000 = 1,5 mA."
+        },
+        {
+          "label": "Tension à 0,1 s",
+          "unit": "V",
+          "expected": 5.792723,
+          "method": "8 − 6 exp(−1) ≈ 5,79."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      10,
+      100,
+      10
+    ],
+    "task": "À quel instant la montée atteint-elle environ 6,32 V ? Doublez C et recommencez.",
+    "answer": "Il faut environ 1 ms puis 2 ms. Doubler C double τ. Le niveau final reste à 10 V."
+  }
+}

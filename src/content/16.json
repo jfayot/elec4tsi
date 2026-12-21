@@ -1,0 +1,365 @@
+{
+  "title": "Capteurs et acquisition",
+  "subtitle": "Étalonnage, échantillonnage et quantification",
+  "subject": "SII",
+  "prereq": "Signaux périodiques et fonctions affines",
+  "objective": "Passer d’une mesure physique à un code numérique et choisir une acquisition qui préserve les fréquences utiles.",
+  "lab": "sample",
+  "skills": [
+    "Capteur",
+    "Échantillonnage",
+    "Quantification"
+  ],
+  "pitfall": "Augmenter le nombre de bits améliore la résolution en amplitude sans corriger un échantillonnage trop lent.",
+  "remember": "Distinguez le pas de temps, le pas de tension et la durée totale d’observation.",
+  "lesson": "**Étalonner une voie**\n\nPour un capteur affine $U=Sx+b$, la sensibilité S est le rapport des variations de sortie et d’entrée. L’ordonnée b est le décalage à zéro.\n\n**Échantillonner le signal**\n\nLa carte relève une valeur tous les $T_e=1/f_e$. Pour un signal limité en fréquence, choisissez $f_e>2f_{max}$ avec une marge et un filtre analogique anti-repliement.\n\n**Quantifier une tension**\n\nUn CAN idéal à n bits distingue $2^n$ codes. Avec des intervalles égaux, le pas est $q=(U_{max}-U_{min})/2^n$.\n\n**Traiter les mesures**\n\nSur N points espacés de Te, la grille fréquentielle est espacée de $\\Delta f=f_e/N$. Augmenter la durée affine cette grille.",
+  "questions": [
+    {
+      "prompt": "Que traduit une faible dispersion ?",
+      "options": [
+        "Justesse",
+        "Fidélité",
+        "Sensibilité"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La moyenne s’éloigne de la référence.",
+        "Les répétitions donnent des résultats proches.",
+        "Elle relie deux variations."
+      ]
+    },
+    {
+      "prompt": "Quel est le pas spectral sur N points ?",
+      "options": [
+        "1/fe",
+        "fe/2",
+        "fe/N"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "C’est la période d’échantillonnage.",
+        "La bande représentable est limitée par la demi-fréquence.",
+        "L’observation correspond à N périodes d’échantillonnage."
+      ]
+    },
+    {
+      "prompt": "Combien de codes sur 8 bits ?",
+      "options": [
+        "256",
+        "255",
+        "1024"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "2 puissance 8 vaut 256.",
+        "On compte à partir de zéro.",
+        "2 puissance 10 vaut 1024."
+      ]
+    },
+    {
+      "prompt": "Qui transforme une tension en nombre ?",
+      "options": [
+        "CNA",
+        "Capteur analogique",
+        "CAN"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La conversion est numérique vers analogique.",
+        "Il traduit une grandeur physique.",
+        "La conversion est analogique vers numérique."
+      ]
+    },
+    {
+      "prompt": "À 1 kHz d’échantillonnage, où apparaît un cosinus de 400 Hz ?",
+      "options": [
+        "100 Hz",
+        "400 Hz",
+        "300 Hz"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "1000 − 900 = 100.",
+        "400 est sous la limite de 500 Hz.",
+        "1000 − 700 = 300."
+      ]
+    },
+    {
+      "prompt": "Quelle qualité souffre d’un biais constant ?",
+      "options": [
+        "Fidélité",
+        "Sensibilité",
+        "Justesse"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Les répétitions donnent des résultats proches.",
+        "Elle relie deux variations.",
+        "La moyenne s’éloigne de la référence."
+      ]
+    },
+    {
+      "prompt": "Quel intervalle sépare deux mesures ?",
+      "options": [
+        "fe/N",
+        "fe/2",
+        "1/fe"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "L’observation correspond à N périodes d’échantillonnage.",
+        "La bande représentable est limitée par la demi-fréquence.",
+        "C’est la période d’échantillonnage."
+      ]
+    },
+    {
+      "prompt": "Quel est le plus grand entier non signé sur 8 bits ?",
+      "options": [
+        "255",
+        "256",
+        "1024"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "On compte à partir de zéro.",
+        "2 puissance 8 vaut 256.",
+        "2 puissance 10 vaut 1024."
+      ]
+    },
+    {
+      "prompt": "Qui transforme un code en tension ?",
+      "options": [
+        "CNA",
+        "CAN",
+        "Capteur analogique"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "La conversion est numérique vers analogique.",
+        "La conversion est analogique vers numérique.",
+        "Il traduit une grandeur physique."
+      ]
+    },
+    {
+      "prompt": "À 1 kHz d’échantillonnage, où apparaît un cosinus de 900 Hz ?",
+      "options": [
+        "300 Hz",
+        "100 Hz",
+        "400 Hz"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "1000 − 700 = 300.",
+        "1000 − 900 = 100.",
+        "400 est sous la limite de 500 Hz."
+      ]
+    },
+    {
+      "prompt": "Comment nomme-t-on la pente d’étalonnage ?",
+      "options": [
+        "Justesse",
+        "Fidélité",
+        "Sensibilité"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La moyenne s’éloigne de la référence.",
+        "Les répétitions donnent des résultats proches.",
+        "Elle relie deux variations."
+      ]
+    },
+    {
+      "prompt": "Quelle est la limite de Nyquist ?",
+      "options": [
+        "fe/2",
+        "1/fe",
+        "fe/N"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La bande représentable est limitée par la demi-fréquence.",
+        "C’est la période d’échantillonnage.",
+        "L’observation correspond à N périodes d’échantillonnage."
+      ]
+    },
+    {
+      "prompt": "Combien de codes sur 10 bits ?",
+      "options": [
+        "256",
+        "1024",
+        "255"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "2 puissance 8 vaut 256.",
+        "2 puissance 10 vaut 1024.",
+        "On compte à partir de zéro."
+      ]
+    },
+    {
+      "prompt": "Quel dispositif convertit une température en tension ?",
+      "options": [
+        "CAN",
+        "Capteur analogique",
+        "CNA"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La conversion est analogique vers numérique.",
+        "Il traduit une grandeur physique.",
+        "La conversion est numérique vers analogique."
+      ]
+    },
+    {
+      "prompt": "À 1 kHz d’échantillonnage, où apparaît un cosinus de 700 Hz ?",
+      "options": [
+        "400 Hz",
+        "100 Hz",
+        "300 Hz"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "400 est sous la limite de 500 Hz.",
+        "1000 − 900 = 100.",
+        "1000 − 700 = 300."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Capteur de position",
+      "task": "La tension passe de 1 V à 5 V pour une position allant de 0 à 0,2 m. La loi est affine.",
+      "hints": [
+        "Divisez la variation de tension par la course.",
+        "Retirez le décalage de zéro."
+      ],
+      "parts": [
+        {
+          "label": "Sensibilité",
+          "unit": "V/m",
+          "expected": 20,
+          "method": "(5 − 1)/0,2 = 20."
+        },
+        {
+          "label": "Tension à 0,1 m",
+          "unit": "V",
+          "expected": 3,
+          "method": "1 + 20 × 0,1 = 3."
+        },
+        {
+          "label": "Position pour 4 V",
+          "unit": "m",
+          "expected": 0.15,
+          "method": "(4 − 1)/20 = 0,15."
+        }
+      ]
+    },
+    {
+      "title": "Enregistrement",
+      "task": "Une carte relève 4000 points à 2 kHz. Utilisez la durée de fenêtre N/fe.",
+      "hints": [
+        "Inversez fe.",
+        "Le pas spectral est l’inverse de la durée."
+      ],
+      "parts": [
+        {
+          "label": "Pas de temps",
+          "unit": "s",
+          "expected": 0.0005,
+          "method": "1/2000 = 0,5 ms."
+        },
+        {
+          "label": "Durée",
+          "unit": "s",
+          "expected": 2,
+          "method": "4000/2000 = 2."
+        },
+        {
+          "label": "Pas spectral",
+          "unit": "Hz",
+          "expected": 0.5,
+          "method": "1/2 = 0,5."
+        }
+      ]
+    },
+    {
+      "title": "CAN idéal",
+      "task": "Un CAN 12 bits couvre 0 à 4,096 V avec intervalles égaux et reconstruction au centre.",
+      "hints": [
+        "Calculez le nombre de codes.",
+        "Divisez l’étendue par ce nombre."
+      ],
+      "parts": [
+        {
+          "label": "Nombre de codes",
+          "unit": "",
+          "expected": 4096,
+          "method": "2¹² = 4096."
+        },
+        {
+          "label": "Pas",
+          "unit": "V",
+          "expected": 0.001,
+          "method": "4,096/4096 = 1 mV."
+        },
+        {
+          "label": "Erreur maximale hors saturation",
+          "unit": "V",
+          "expected": 0.0005,
+          "method": "q/2 = 0,5 mV."
+        }
+      ]
+    },
+    {
+      "title": "Repliement",
+      "task": "Un cosinus de 750 Hz est acquis à 1000 Hz sur 500 points.",
+      "hints": [
+        "Repliez autour de la demi-fréquence.",
+        "Calculez le pas fe/N."
+      ],
+      "parts": [
+        {
+          "label": "Limite de Nyquist",
+          "unit": "Hz",
+          "expected": 500,
+          "method": "1000/2 = 500."
+        },
+        {
+          "label": "Fréquence apparente",
+          "unit": "Hz",
+          "expected": 250,
+          "method": "1000 − 750 = 250."
+        },
+        {
+          "label": "Pas spectral",
+          "unit": "Hz",
+          "expected": 2,
+          "method": "1000/500 = 2."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      300,
+      500
+    ],
+    "task": "Quelle fréquence semble avoir le signal échantillonné ? Passez ensuite à 1 500 Hz d’acquisition.",
+    "answer": "À 500 Hz, le signal de 300 Hz se replie à 200 Hz. À 1 500 Hz, la fréquence de 300 Hz est correctement représentée."
+  }
+}

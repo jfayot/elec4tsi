@@ -1,0 +1,377 @@
+{
+  "title": "Mesurer un signal électrique",
+  "subtitle": "Multimètre, GBF, oscilloscope et incertitudes",
+  "subject": "Physique",
+  "prereq": "Tension et courant, diviseur de tension",
+  "objective": "Choisir un branchement de mesure, lire un oscillogramme et quantifier une perturbation.",
+  "lab": "scope",
+  "skills": [
+    "Appareils",
+    "Oscillogramme",
+    "Incertitude"
+  ],
+  "pitfall": "Les masses des voies d’un oscilloscope de table sont souvent reliées. Deux pinces à des potentiels différents peuvent provoquer un court-circuit.",
+  "remember": "Identifiez la référence commune, les calibres, le couplage et la nature de la grandeur affichée.",
+  "lesson": "**Choisir l’instrument**\n\nLe voltmètre se branche en dérivation avec une grande résistance d’entrée. L’ampèremètre s’insère en série avec une faible résistance.\n\n**Régler les voies**\n\nUne période occupant n divisions horizontales donne $T=n\\times\\text{base de temps}$. La fréquence vaut $f=1/T$.\n\n**Mesurer indirectement**\n\nAux bornes d’une résistance étalon, $i(t)=u_R(t)/R$. Ajoutée en série, cette résistance change aussi le courant recherché.\n\n**Comparer deux résultats**\n\nPour deux mesures indépendantes, l’écart normalisé est $z=|x_1-x_2|/\\sqrt{u_1^2+u_2^2}$ où les u sont des incertitudes-types.",
+  "questions": [
+    {
+      "prompt": "Quel appareil mesure directement une tension continue ?",
+      "options": [
+        "Ampèremètre",
+        "Voltmètre",
+        "Ohmmètre"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le courant traverse l’appareil.",
+        "Il compare deux potentiels.",
+        "Il injecte son propre courant de mesure."
+      ]
+    },
+    {
+      "prompt": "Que donne l’écart vertical entre maximum et minimum en volts ?",
+      "options": [
+        "Fréquence",
+        "Période",
+        "Crête à crête"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Un cycle par période donne f = 1/T.",
+        "La durée est horizontale.",
+        "Il mesure toute l’excursion."
+      ]
+    },
+    {
+      "prompt": "Si on ajoute la même constante à chaque mesure, que devient la dispersion ?",
+      "options": [
+        "Doublée",
+        "Divisée par deux",
+        "Inchangée"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "Elle est proportionnelle à l’écart-type.",
+        "La racine de quatre vaut deux.",
+        "Les écarts à la moyenne restent identiques."
+      ]
+    },
+    {
+      "prompt": "Quel appareil produit une sinusoïde de test ?",
+      "options": [
+        "Oscilloscope",
+        "GBF",
+        "Résistance étalon"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La base de temps organise le tracé.",
+        "Le générateur fournit le signal.",
+        "La loi d’Ohm relie les deux."
+      ]
+    },
+    {
+      "prompt": "Pour un sinus centré de 8 V crête à crête, quelle moyenne ?",
+      "options": [
+        "0 V",
+        "2,83 V",
+        "4 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Les deux alternances se compensent.",
+        "Il faut diviser 4 V par la racine de deux.",
+        "La crête vaut la moitié de l’excursion."
+      ]
+    },
+    {
+      "prompt": "Quel instrument insère-t-on en série pour lire I ?",
+      "options": [
+        "Ampèremètre",
+        "Ohmmètre",
+        "Voltmètre"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le courant traverse l’appareil.",
+        "Il injecte son propre courant de mesure.",
+        "Il compare deux potentiels."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur s’obtient en inversant la période ?",
+      "options": [
+        "Crête à crête",
+        "Période",
+        "Fréquence"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Il mesure toute l’excursion.",
+        "La durée est horizontale.",
+        "Un cycle par période donne f = 1/T."
+      ]
+    },
+    {
+      "prompt": "Si on quadruple le nombre de mesures indépendantes à dispersion fixe, que devient l’incertitude sur la moyenne ?",
+      "options": [
+        "Inchangée",
+        "Divisée par deux",
+        "Doublée"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Les écarts à la moyenne restent identiques.",
+        "La racine de quatre vaut deux.",
+        "Elle est proportionnelle à l’écart-type."
+      ]
+    },
+    {
+      "prompt": "Quel instrument affiche u en fonction du temps ?",
+      "options": [
+        "Résistance étalon",
+        "GBF",
+        "Oscilloscope"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La loi d’Ohm relie les deux.",
+        "Le générateur fournit le signal.",
+        "La base de temps organise le tracé."
+      ]
+    },
+    {
+      "prompt": "Pour un sinus centré de 8 V crête à crête, quelle valeur efficace approchée ?",
+      "options": [
+        "2,83 V",
+        "0 V",
+        "4 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Il faut diviser 4 V par la racine de deux.",
+        "Les deux alternances se compensent.",
+        "La crête vaut la moitié de l’excursion."
+      ]
+    },
+    {
+      "prompt": "Quel appareil mesure R hors tension ?",
+      "options": [
+        "Ampèremètre",
+        "Voltmètre",
+        "Ohmmètre"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le courant traverse l’appareil.",
+        "Il compare deux potentiels.",
+        "Il injecte son propre courant de mesure."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur lit-on avec les secondes par division ?",
+      "options": [
+        "Fréquence",
+        "Période",
+        "Crête à crête"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Un cycle par période donne f = 1/T.",
+        "La durée est horizontale.",
+        "Il mesure toute l’excursion."
+      ]
+    },
+    {
+      "prompt": "Si on double seulement la dispersion, que devient cette incertitude ?",
+      "options": [
+        "Doublée",
+        "Inchangée",
+        "Divisée par deux"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Elle est proportionnelle à l’écart-type.",
+        "Les écarts à la moyenne restent identiques.",
+        "La racine de quatre vaut deux."
+      ]
+    },
+    {
+      "prompt": "Quel élément passif transforme une intensité en tension proportionnelle ?",
+      "options": [
+        "GBF",
+        "Résistance étalon",
+        "Oscilloscope"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le générateur fournit le signal.",
+        "La loi d’Ohm relie les deux.",
+        "La base de temps organise le tracé."
+      ]
+    },
+    {
+      "prompt": "Pour un sinus centré de 8 V crête à crête, quelle amplitude ?",
+      "options": [
+        "0 V",
+        "2,83 V",
+        "4 V"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Les deux alternances se compensent.",
+        "Il faut diviser 4 V par la racine de deux.",
+        "La crête vaut la moitié de l’excursion."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Lecture de l’écran",
+      "task": "Sur l’oscilloscope, relevez la période commune et l’amplitude de la voie A. Déplacez le curseur pour repérer les crêtes.",
+      "hints": [
+        "La voie A est la courbe verte. Relevez l’écart entre deux passages par zéro de même pente.",
+        "L’amplitude est la moitié de l’écart entre les deux valeurs extrêmes."
+      ],
+      "parts": [
+        {
+          "label": "Période",
+          "unit": "s",
+          "expected": 0.002,
+          "method": "La voie A coupe zéro en montant à 0 ms puis à 2 ms. La période vaut 0,002 s."
+        },
+        {
+          "label": "Fréquence",
+          "unit": "Hz",
+          "expected": 500,
+          "method": "1/0,002 = 500."
+        },
+        {
+          "label": "Amplitude",
+          "unit": "V",
+          "expected": 6,
+          "method": "La voie A varie entre −6 et 6 V. La demi-excursion vaut 6 V."
+        }
+      ],
+      "trace": {
+        "experiment": "scope",
+        "params": [
+          500,
+          6,
+          2,
+          90
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Sonde de courant",
+      "task": "Une résistance de mesure de 2 Ω est ajoutée en série à 98 Ω sous 5 V.",
+      "hints": [
+        "Additionnez les résistances.",
+        "La chute aux bornes de la sonde est proportionnelle au courant."
+      ],
+      "parts": [
+        {
+          "label": "Résistance totale",
+          "unit": "Ω",
+          "expected": 100,
+          "method": "98 + 2 = 100."
+        },
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.05,
+          "method": "5/100 = 0,05."
+        },
+        {
+          "label": "Tension de mesure",
+          "unit": "V",
+          "expected": 0.1,
+          "method": "2 × 0,05 = 0,1."
+        }
+      ]
+    },
+    {
+      "title": "Résistance inconnue",
+      "task": "Une source de 10 V alimente 2 kΩ et X en série. Un voltmètre idéal lit 6 V sur X.",
+      "hints": [
+        "Utilisez la loi des mailles.",
+        "Le courant est commun."
+      ],
+      "parts": [
+        {
+          "label": "Tension sur la résistance connue",
+          "unit": "V",
+          "expected": 4,
+          "method": "10 − 6 = 4."
+        },
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.002,
+          "method": "4/2000 = 0,002."
+        },
+        {
+          "label": "X",
+          "unit": "Ω",
+          "expected": 3000,
+          "method": "6/0,002 = 3000."
+        }
+      ]
+    },
+    {
+      "title": "Écart normalisé",
+      "task": "Deux mesures indépendantes donnent 5,1 V et 5,0 V avec des incertitudes-types de 0,03 V et 0,04 V.",
+      "hints": [
+        "Prenez une différence absolue.",
+        "Combinez les incertitudes par somme quadratique."
+      ],
+      "parts": [
+        {
+          "label": "Écart absolu",
+          "unit": "V",
+          "expected": 0.1,
+          "method": "5,1 − 5 = 0,1."
+        },
+        {
+          "label": "Incertitude combinée",
+          "unit": "V",
+          "expected": 0.05,
+          "method": "√(0,03² + 0,04²) = 0,05."
+        },
+        {
+          "label": "Écart normalisé",
+          "unit": "",
+          "expected": 2,
+          "method": "0,1/0,05 = 2."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      50,
+      4,
+      2,
+      -90
+    ],
+    "task": "Relevez les instants des deux premières crêtes positives, une sur chaque voie. Quelle voie est en retard ?",
+    "answer": "A culmine vers 5 ms et B vers 10 ms. Les 5 ms de retard sur 20 ms représentent un quart de période."
+  }
+}

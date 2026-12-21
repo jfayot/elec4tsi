@@ -1,0 +1,367 @@
+{
+  "title": "Spectres et valeurs efficaces",
+  "subtitle": "Fondamental, harmoniques et composante continue",
+  "subject": "Physique",
+  "prereq": "Sinusoïdes et intégrales",
+  "objective": "Lire un spectre en amplitude et calculer la puissance dissipée par un signal périodique.",
+  "lab": "spectrum",
+  "skills": [
+    "Spectre",
+    "Moyenne",
+    "Valeur efficace"
+  ],
+  "pitfall": "La moyenne des carrés est différente du carré de la moyenne.",
+  "remember": "Dans un spectre en amplitudes crêtes, divisez chaque raie sinusoïdale par √2 avant la somme quadratique des valeurs efficaces.",
+  "lesson": "**Lire les raies**\n\nUn signal périodique peut se décrire par une composante continue et des sinusoïdes aux fréquences $nf_0$ avec $f_0=1/T$.\n\n**Calculer une moyenne**\n\nLa valeur moyenne est $\\langle u\\rangle=\\frac1T\\int_0^T u(t)\\,dt$.\n\n**Retrouver l’effet thermique**\n\nLa tension efficace est $U_{eff}=\\sqrt{\\langle u^2\\rangle}$. Elle produit la même puissance moyenne dans une résistance que la tension continue de même valeur.\n\n**Additionner des composantes**\n\nSur une période commune, les produits de deux harmoniques distinctes ont une moyenne nulle. Ainsi $U_{eff}^2=U_0^2+\\sum_{n\\ge1}A_n^2/2$ pour des amplitudes crêtes.",
+  "questions": [
+    {
+      "prompt": "Où lit-on l’harmonique trois ?",
+      "options": [
+        "À 0 Hz",
+        "À 3f₀",
+        "À f₀"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La composante constante ne varie pas.",
+        "Le rang multiplie la fréquence fondamentale.",
+        "C’est la fréquence de répétition."
+      ]
+    },
+    {
+      "prompt": "Quelle moyenne pour un sinus centré de crête 6 V ?",
+      "options": [
+        "3 V",
+        "0 V",
+        "6 V"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "L’aire représente la moitié du rectangle.",
+        "Les alternances se compensent.",
+        "La valeur reste fixe."
+      ]
+    },
+    {
+      "prompt": "Quel rapport efficace sur crête pour un carré symétrique ±E ?",
+      "options": [
+        "1/√2",
+        "1/2",
+        "1"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "La moyenne du carré normalisé vaut 1/2.",
+        "La racine de 1/4 vaut 1/2.",
+        "Le carré est constant."
+      ]
+    },
+    {
+      "prompt": "À f₀ = 50 Hz, où est le rang 7 ?",
+      "options": [
+        "350 Hz",
+        "250 Hz",
+        "100 Hz"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "7 × 50 = 350.",
+        "5 × 50 = 250.",
+        "2 × 50 = 100."
+      ]
+    },
+    {
+      "prompt": "Deux sinus de même fréquence et même amplitude sont en opposition. Quelle est leur somme ?",
+      "options": [
+        "Un sinus de fréquence double",
+        "Un sinus d’amplitude double",
+        "Un signal nul"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "L’addition linéaire ne crée pas de fréquence nouvelle.",
+        "Les deux sinus devraient être en phase.",
+        "Les amplitudes complexes sont opposées."
+      ]
+    },
+    {
+      "prompt": "Où lit-on la moyenne ?",
+      "options": [
+        "À 0 Hz",
+        "À f₀",
+        "À 3f₀"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "La composante constante ne varie pas.",
+        "C’est la fréquence de répétition.",
+        "Le rang multiplie la fréquence fondamentale."
+      ]
+    },
+    {
+      "prompt": "Quelle moyenne pour un créneau 0 à 6 V actif la moitié du temps ?",
+      "options": [
+        "0 V",
+        "6 V",
+        "3 V"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Les alternances se compensent.",
+        "La valeur reste fixe.",
+        "L’aire représente la moitié du rectangle."
+      ]
+    },
+    {
+      "prompt": "Quel rapport efficace sur crête pour un créneau 0 à E actif un quart du temps ?",
+      "options": [
+        "1",
+        "1/2",
+        "1/√2"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Le carré est constant.",
+        "La racine de 1/4 vaut 1/2.",
+        "La moyenne du carré normalisé vaut 1/2."
+      ]
+    },
+    {
+      "prompt": "À f₀ = 50 Hz, où est le rang 2 ?",
+      "options": [
+        "250 Hz",
+        "100 Hz",
+        "350 Hz"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "5 × 50 = 250.",
+        "2 × 50 = 100.",
+        "7 × 50 = 350."
+      ]
+    },
+    {
+      "prompt": "Un signal vaut −1 V pendant la moitié de la période et 3 V le reste du temps. Quelle est sa moyenne ?",
+      "options": [
+        "0 V",
+        "2 V",
+        "1 V"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Il faudrait deux niveaux opposés de même module.",
+        "La demi-excursion donne 2 V.",
+        "Les durées sont égales, donc (−1 + 3)/2 = 1 V."
+      ]
+    },
+    {
+      "prompt": "Où lit-on le fondamental ?",
+      "options": [
+        "À 0 Hz",
+        "À 3f₀",
+        "À f₀"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La composante constante ne varie pas.",
+        "Le rang multiplie la fréquence fondamentale.",
+        "C’est la fréquence de répétition."
+      ]
+    },
+    {
+      "prompt": "Quelle moyenne pour une tension constante de 6 V ?",
+      "options": [
+        "3 V",
+        "0 V",
+        "6 V"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "L’aire représente la moitié du rectangle.",
+        "Les alternances se compensent.",
+        "La valeur reste fixe."
+      ]
+    },
+    {
+      "prompt": "Quel rapport efficace sur crête pour un sinus centré ?",
+      "options": [
+        "1",
+        "1/√2",
+        "1/2"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Le carré est constant.",
+        "La moyenne du carré normalisé vaut 1/2.",
+        "La racine de 1/4 vaut 1/2."
+      ]
+    },
+    {
+      "prompt": "À f₀ = 50 Hz, où est le rang 5 ?",
+      "options": [
+        "350 Hz",
+        "250 Hz",
+        "100 Hz"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "7 × 50 = 350.",
+        "5 × 50 = 250.",
+        "2 × 50 = 100."
+      ]
+    },
+    {
+      "prompt": "Que devient la moyenne si un filtre supprime uniquement la composante continue ?",
+      "options": [
+        "Elle devient nulle",
+        "Elle reste nécessairement positive",
+        "Elle devient la valeur efficace"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Les sinusoïdes restantes ont une moyenne nulle.",
+        "La composante constante vient d’être supprimée.",
+        "La valeur efficace mesure un effet thermique."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Créneau unipolaire",
+      "task": "Un créneau 0 à 12 V est haut pendant 25 % d’une période de 4 ms.",
+      "hints": [
+        "Déterminez le temps haut.",
+        "La moyenne quadratique fait intervenir √α."
+      ],
+      "parts": [
+        {
+          "label": "Temps haut",
+          "unit": "s",
+          "expected": 0.001,
+          "method": "0,25 × 4 ms = 1 ms."
+        },
+        {
+          "label": "Moyenne",
+          "unit": "V",
+          "expected": 3,
+          "method": "12 × 0,25 = 3."
+        },
+        {
+          "label": "Valeur efficace",
+          "unit": "V",
+          "expected": 6,
+          "method": "12 × √0,25 = 6."
+        }
+      ]
+    },
+    {
+      "title": "Spectre de tension",
+      "task": "Une composante continue de 2 V et deux sinus distincts de crêtes 6 V et 4 V alimentent 30 Ω.",
+      "hints": [
+        "Les carrés des valeurs efficaces s’ajoutent.",
+        "Le continu ne se divise pas par √2."
+      ],
+      "parts": [
+        {
+          "label": "Moyenne",
+          "unit": "V",
+          "expected": 2,
+          "method": "Seul le continu contribue."
+        },
+        {
+          "label": "Valeur efficace",
+          "unit": "V",
+          "expected": 5.4772256,
+          "method": "√(4 + 18 + 8) = √30."
+        },
+        {
+          "label": "Puissance moyenne",
+          "unit": "W",
+          "expected": 1,
+          "method": "30/30 = 1."
+        }
+      ]
+    },
+    {
+      "title": "Rang harmonique",
+      "task": "Un signal de période 2 ms contient une raie à 3500 Hz de crête 10 V.",
+      "hints": [
+        "Inversez la période.",
+        "Divisez la fréquence de raie par le fondamental."
+      ],
+      "parts": [
+        {
+          "label": "Fondamental",
+          "unit": "Hz",
+          "expected": 500,
+          "method": "1/0,002 = 500."
+        },
+        {
+          "label": "Rang",
+          "unit": "",
+          "expected": 7,
+          "method": "3500/500 = 7."
+        },
+        {
+          "label": "Valeur efficace de cette raie",
+          "unit": "V",
+          "expected": 7.07107,
+          "method": "10/√2 ≈ 7,07."
+        }
+      ]
+    },
+    {
+      "title": "Commande résistive",
+      "task": "Une résistance de 16 Ω voit un créneau de 0 à 20 V avec un rapport cyclique de 36 %.",
+      "hints": [
+        "Le carré du signal vaut 400 pendant le temps haut.",
+        "Utilisez la tension efficace pour la puissance."
+      ],
+      "parts": [
+        {
+          "label": "Moyenne",
+          "unit": "V",
+          "expected": 7.2,
+          "method": "20 × 0,36 = 7,2."
+        },
+        {
+          "label": "Valeur efficace",
+          "unit": "V",
+          "expected": 12,
+          "method": "20 × 0,6 = 12."
+        },
+        {
+          "label": "Puissance moyenne",
+          "unit": "W",
+          "expected": 9,
+          "method": "144/16 = 9."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      100,
+      2,
+      100,
+      10
+    ],
+    "task": "Comparez les raies à 100 et 300 Hz en entrée et en sortie.",
+    "answer": "Les deux composantes entrent avec 2 V crête. Après filtrage, elles valent environ 1,69 V et 0,94 V. La troisième harmonique est davantage atténuée."
+  }
+}

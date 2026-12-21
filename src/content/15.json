@@ -1,0 +1,373 @@
+{
+  "title": "Filtres et diagrammes de Bode",
+  "subtitle": "Gain, phase, coupure et réponse à un spectre",
+  "subject": "Physique",
+  "prereq": "Impédances et logarithmes",
+  "objective": "Prévoir un signal de sortie en utilisant une fonction de transfert du premier ou du second ordre.",
+  "lab": "lp",
+  "skills": [
+    "Transfert",
+    "Bode",
+    "Filtrage"
+  ],
+  "pitfall": "Le gain en décibels porte sur un rapport d’amplitudes. Une division par deux correspond à environ −6 dB.",
+  "remember": "Étudiez d’abord les limites basse et haute fréquence, puis la coupure et le déphasage.",
+  "lesson": "**Construire une fonction de transfert**\n\nLe rapport complexe $H=\\underline U_s/\\underline U_e$ contient gain et phase. Avec la sortie sur C d’un RC série, le diviseur donne $H=1/(1+j\\omega RC)$.\n\n**Lire les deux diagrammes**\n\nLa coupure du RC est $f_c=1/(2\\pi RC)$. Le gain est $G=20\\log_{10}|H|$ et la phase est l’argument de H.\n\n**Passer au second ordre**\n\nEn posant $x=\\omega/\\omega_0$, le RLC série donne un dénominateur $D=1-x^2+jx/Q$. La sortie sur C donne $1/D$ et celle sur R donne $(jx/Q)/D$.\n\n**Filtrer raie par raie**\n\nPour chaque raie, multipliez l’amplitude par le module de H et ajoutez sa phase à celle du signal initial. Recomposez la somme dans le temps.",
+  "questions": [
+    {
+      "prompt": "Quelle sortie donne un passe-bas RC série ?",
+      "options": [
+        "Sur l’ensemble RC",
+        "Sur R",
+        "Sur C"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La tension totale est la tension imposée.",
+        "À basse fréquence le courant tend vers zéro.",
+        "À haute fréquence C tend vers un fil."
+      ]
+    },
+    {
+      "prompt": "Quel gain pour un module de 0,1 ?",
+      "options": [
+        "20 dB",
+        "−20 dB",
+        "0 dB"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le logarithme décimal vaut 1.",
+        "Le logarithme décimal vaut −1.",
+        "Le logarithme de 1 vaut zéro."
+      ]
+    },
+    {
+      "prompt": "Quel filtre atténue les deux extrémités du spectre ?",
+      "options": [
+        "Passe-bande",
+        "Passe-bas",
+        "Passe-haut"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Il sélectionne une zone centrale.",
+        "Sa bande inclut la fréquence nulle.",
+        "Sa bande est au-dessus de la coupure."
+      ]
+    },
+    {
+      "prompt": "Si R double à C fixe, que devient fc ?",
+      "options": [
+        "Doublée",
+        "Divisée par deux",
+        "Inchangée"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "RC est divisé par deux.",
+        "RC double.",
+        "Le produit RC est conservé."
+      ]
+    },
+    {
+      "prompt": "Quelle phase à la coupure du passe-haut RC ?",
+      "options": [
+        "−45°",
+        "0°",
+        "45°"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "L’argument de 1/(1+j) vaut −45°.",
+        "Le rapport est réel positif.",
+        "Le numérateur ajoute 90°."
+      ]
+    },
+    {
+      "prompt": "Quelle sortie donne un passe-haut RC série ?",
+      "options": [
+        "Sur C",
+        "Sur l’ensemble RC",
+        "Sur R"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "À haute fréquence C tend vers un fil.",
+        "La tension totale est la tension imposée.",
+        "À basse fréquence le courant tend vers zéro."
+      ]
+    },
+    {
+      "prompt": "Quel gain pour un module de 10 ?",
+      "options": [
+        "20 dB",
+        "−20 dB",
+        "0 dB"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Le logarithme décimal vaut 1.",
+        "Le logarithme décimal vaut −1.",
+        "Le logarithme de 1 vaut zéro."
+      ]
+    },
+    {
+      "prompt": "Quel filtre transmet le continu mais atténue les hautes fréquences ?",
+      "options": [
+        "Passe-bande",
+        "Passe-bas",
+        "Passe-haut"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Il sélectionne une zone centrale.",
+        "Sa bande inclut la fréquence nulle.",
+        "Sa bande est au-dessus de la coupure."
+      ]
+    },
+    {
+      "prompt": "Si C est divisée par deux à R fixe, que devient fc ?",
+      "options": [
+        "Inchangée",
+        "Doublée",
+        "Divisée par deux"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le produit RC est conservé.",
+        "RC est divisé par deux.",
+        "RC double."
+      ]
+    },
+    {
+      "prompt": "Quelle phase à l’accord du passe-bande RLC sur R ?",
+      "options": [
+        "−45°",
+        "45°",
+        "0°"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "L’argument de 1/(1+j) vaut −45°.",
+        "Le numérateur ajoute 90°.",
+        "Le rapport est réel positif."
+      ]
+    },
+    {
+      "prompt": "Quelle sortie recopie toute l’entrée RC idéale ?",
+      "options": [
+        "Sur R",
+        "Sur C",
+        "Sur l’ensemble RC"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "À basse fréquence le courant tend vers zéro.",
+        "À haute fréquence C tend vers un fil.",
+        "La tension totale est la tension imposée."
+      ]
+    },
+    {
+      "prompt": "Quel gain pour un module de 1 ?",
+      "options": [
+        "20 dB",
+        "−20 dB",
+        "0 dB"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le logarithme décimal vaut 1.",
+        "Le logarithme décimal vaut −1.",
+        "Le logarithme de 1 vaut zéro."
+      ]
+    },
+    {
+      "prompt": "Quel filtre coupe le continu et transmet les hautes fréquences ?",
+      "options": [
+        "Passe-haut",
+        "Passe-bande",
+        "Passe-bas"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Sa bande est au-dessus de la coupure.",
+        "Il sélectionne une zone centrale.",
+        "Sa bande inclut la fréquence nulle."
+      ]
+    },
+    {
+      "prompt": "Si R double et C diminue de moitié, que devient fc ?",
+      "options": [
+        "Inchangée",
+        "Divisée par deux",
+        "Doublée"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le produit RC est conservé.",
+        "RC double.",
+        "RC est divisé par deux."
+      ]
+    },
+    {
+      "prompt": "Quelle phase à la coupure du passe-bas RC ?",
+      "options": [
+        "45°",
+        "−45°",
+        "0°"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le numérateur ajoute 90°.",
+        "L’argument de 1/(1+j) vaut −45°.",
+        "Le rapport est réel positif."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Coupure RC",
+      "task": "R = 1 kΩ et C = 100 nF. Sortie sur C.",
+      "hints": [
+        "Commencez par RC.",
+        "Utilisez ω = 2πf."
+      ],
+      "parts": [
+        {
+          "label": "Constante de temps",
+          "unit": "s",
+          "expected": 0.0001,
+          "method": "1000 × 100 nF = 100 µs."
+        },
+        {
+          "label": "Pulsation de coupure",
+          "unit": "rad/s",
+          "expected": 10000,
+          "method": "1/0,0001 = 10000."
+        },
+        {
+          "label": "Fréquence de coupure",
+          "unit": "Hz",
+          "expected": 1591.5494,
+          "method": "10000/(2π) ≈ 1592."
+        }
+      ],
+      "trace": {
+        "experiment": "lp",
+        "params": [
+          1000,
+          0.1
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Lecture de Bode",
+      "task": "Un étage présente −20 dB et −60° à 1 kHz. Entrée de crête 5 V et phase +15°.",
+      "hints": [
+        "Inversez le logarithme.",
+        "Additionnez les phases."
+      ],
+      "parts": [
+        {
+          "label": "Module",
+          "unit": "",
+          "expected": 0.1,
+          "method": "10 puissance (−20/20) = 0,1."
+        },
+        {
+          "label": "Crête de sortie",
+          "unit": "V",
+          "expected": 0.5,
+          "method": "5 × 0,1 = 0,5."
+        },
+        {
+          "label": "Phase de sortie",
+          "unit": "°",
+          "expected": -45,
+          "method": "15 − 60 = −45."
+        }
+      ]
+    },
+    {
+      "title": "À la coupure",
+      "task": "Un passe-haut RC reçoit 8 V crête à sa fréquence de coupure, phase initiale nulle.",
+      "hints": [
+        "Le module est l’inverse de √2.",
+        "La sortie est en avance."
+      ],
+      "parts": [
+        {
+          "label": "Module",
+          "unit": "",
+          "expected": 0.707107,
+          "method": "1/√2 ≈ 0,707."
+        },
+        {
+          "label": "Amplitude de sortie",
+          "unit": "V",
+          "expected": 5.656854,
+          "method": "8/√2 ≈ 5,66."
+        },
+        {
+          "label": "Phase de sortie",
+          "unit": "°",
+          "expected": 45,
+          "method": "90° − 45° = 45°."
+        }
+      ]
+    },
+    {
+      "title": "Cascade isolée",
+      "task": "Deux étages sans interaction ont pour modules 0,5 et 0,2 à la fréquence étudiée. L’entrée vaut 6 V efficaces.",
+      "hints": [
+        "Multipliez les modules.",
+        "Utilisez 20 log du rapport."
+      ],
+      "parts": [
+        {
+          "label": "Module total",
+          "unit": "",
+          "expected": 0.1,
+          "method": "0,5 × 0,2 = 0,1."
+        },
+        {
+          "label": "Gain total",
+          "unit": "dB",
+          "expected": -20,
+          "method": "20 log₁₀(0,1) = −20."
+        },
+        {
+          "label": "Sortie efficace",
+          "unit": "V",
+          "expected": 0.6,
+          "method": "0,1 × 6 = 0,6."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      100,
+      10
+    ],
+    "task": "Relevez la fréquence de coupure et la phase correspondante. Doublez ensuite C.",
+    "answer": "La coupure passe de 159 à 79,6 Hz. À chaque nouvelle coupure le gain est voisin de −3 dB et la phase vaut −45°."
+  }
+}

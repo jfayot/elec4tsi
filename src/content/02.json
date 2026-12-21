@@ -1,0 +1,366 @@
+{
+  "title": "Nœuds, mailles et ARQS",
+  "subtitle": "Conservation de la charge et additivité des tensions",
+  "subject": "Physique",
+  "prereq": "Courant et tension algébriques",
+  "objective": "Établir un système d’équations pour un circuit à plusieurs branches et contrôler la validité du modèle.",
+  "lab": "parallel",
+  "skills": [
+    "Conservation",
+    "Mailles",
+    "Propagation"
+  ],
+  "pitfall": "Deux fils qui se croisent sans point de jonction peuvent appartenir à deux nœuds distincts.",
+  "remember": "Comptez les courants une seule fois par nœud et choisissez un sens de parcours par maille.",
+  "lesson": "**Du fil au réseau**\n\nUn nœud relie des branches. Dans l’approximation des régimes quasi stationnaires (ARQS), la somme des courants entrants égale celle des courants sortants.\n\n**Faire le tour d’une maille**\n\nSur un contour fermé, les différences de potentiel se compensent. Ainsi $u_{AB}+u_{BC}+u_{CA}=0$.\n\n**Tester l’approximation**\n\nPour une taille D et une célérité v, le retard $D/v$ doit être très petit devant la plus courte période pertinente. On vérifie $Df/v\\ll1$.\n\n**Résoudre sans changer les flèches**\n\nUne fois les sens choisis, un courant négatif se conserve avec son signe.",
+  "questions": [
+    {
+      "prompt": "Où circule un même courant entre deux nœuds consécutifs ?",
+      "options": [
+        "Au nœud",
+        "Dans une branche",
+        "Sur une maille"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Les branches s’y rejoignent.",
+        "La branche ne comporte aucune dérivation interne.",
+        "Elle ramène au potentiel de départ."
+      ]
+    },
+    {
+      "prompt": "UAB = 6 V, UBC = 2 V. UAC vaut combien ?",
+      "options": [
+        "−8 V",
+        "0 V",
+        "8 V"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "UCA est l’opposé de UAC.",
+        "La maille est fermée.",
+        "Les tensions s’ajoutent de A à C."
+      ]
+    },
+    {
+      "prompt": "Quelle est la période ?",
+      "options": [
+        "1/f",
+        "v/f",
+        "D/v"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "La période est l’inverse de la fréquence.",
+        "Le signal parcourt vT en une période.",
+        "Une distance divisée par une vitesse donne un temps."
+      ]
+    },
+    {
+      "prompt": "4 mA arrivent, 10 mA repartent. Quel autre courant sortant algébrique ?",
+      "options": [
+        "−6 mA",
+        "14 mA",
+        "6 mA"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "La branche apporte en réalité 6 mA.",
+        "Les deux arrivées s’ajoutent.",
+        "10 − 4 = 6."
+      ]
+    },
+    {
+      "prompt": "Dans une branche idéale en série, quelle grandeur est commune ?",
+      "options": [
+        "La tension",
+        "Le courant",
+        "La somme algébrique"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Les deux extrémités ont les mêmes potentiels respectifs.",
+        "Il ne se divise pas.",
+        "Les différences de potentiel se compensent."
+      ]
+    },
+    {
+      "prompt": "Où écrit-on le bilan des courants ?",
+      "options": [
+        "Au nœud",
+        "Sur une maille",
+        "Dans une branche"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Les branches s’y rejoignent.",
+        "Elle ramène au potentiel de départ.",
+        "La branche ne comporte aucune dérivation interne."
+      ]
+    },
+    {
+      "prompt": "UAB = 6 V, UBC = 2 V. UCA vaut combien ?",
+      "options": [
+        "8 V",
+        "0 V",
+        "−8 V"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Les tensions s’ajoutent de A à C.",
+        "La maille est fermée.",
+        "UCA est l’opposé de UAC."
+      ]
+    },
+    {
+      "prompt": "Quelle est la longueur d’onde ?",
+      "options": [
+        "1/f",
+        "v/f",
+        "D/v"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "La période est l’inverse de la fréquence.",
+        "Le signal parcourt vT en une période.",
+        "Une distance divisée par une vitesse donne un temps."
+      ]
+    },
+    {
+      "prompt": "10 mA arrivent, 4 mA repartent. Quel courant reste à évacuer ?",
+      "options": [
+        "14 mA",
+        "−6 mA",
+        "6 mA"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Les deux arrivées s’ajoutent.",
+        "La branche apporte en réalité 6 mA.",
+        "10 − 4 = 6."
+      ]
+    },
+    {
+      "prompt": "Entre branches en parallèle, quelle grandeur est commune ?",
+      "options": [
+        "La tension",
+        "Le courant",
+        "La somme algébrique"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Les deux extrémités ont les mêmes potentiels respectifs.",
+        "Il ne se divise pas.",
+        "Les différences de potentiel se compensent."
+      ]
+    },
+    {
+      "prompt": "Sur quel chemin fermé additionne-t-on les tensions ?",
+      "options": [
+        "Au nœud",
+        "Sur une maille",
+        "Dans une branche"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Les branches s’y rejoignent.",
+        "Elle ramène au potentiel de départ.",
+        "La branche ne comporte aucune dérivation interne."
+      ]
+    },
+    {
+      "prompt": "Que vaut UAB + UBC + UCA ?",
+      "options": [
+        "0 V",
+        "−8 V",
+        "8 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La maille est fermée.",
+        "UCA est l’opposé de UAC.",
+        "Les tensions s’ajoutent de A à C."
+      ]
+    },
+    {
+      "prompt": "Quel est le temps de propagation ?",
+      "options": [
+        "1/f",
+        "D/v",
+        "v/f"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "La période est l’inverse de la fréquence.",
+        "Une distance divisée par une vitesse donne un temps.",
+        "Le signal parcourt vT en une période."
+      ]
+    },
+    {
+      "prompt": "10 et 4 mA arrivent. Quel courant repart ?",
+      "options": [
+        "6 mA",
+        "−6 mA",
+        "14 mA"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "10 − 4 = 6.",
+        "La branche apporte en réalité 6 mA.",
+        "Les deux arrivées s’ajoutent."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur s’annule en sommant les tensions orientées sur une boucle ?",
+      "options": [
+        "La somme algébrique",
+        "La tension",
+        "Le courant"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Les différences de potentiel se compensent.",
+        "Les deux extrémités ont les mêmes potentiels respectifs.",
+        "Il ne se divise pas."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Double dérivation",
+      "task": "80 mA arrivent en A. Une branche prend 25 mA. Le reste arrive en B et se partage à parts égales.",
+      "hints": [
+        "Traitez A avant B.",
+        "La moitié du courant de liaison passe par chaque sortie de B."
+      ],
+      "parts": [
+        {
+          "label": "Courant de A vers B",
+          "unit": "A",
+          "expected": 0.055,
+          "method": "I = 80 − 25 = 55 mA."
+        },
+        {
+          "label": "Une sortie de B",
+          "unit": "A",
+          "expected": 0.0275,
+          "method": "55/2 = 27,5 mA."
+        },
+        {
+          "label": "Somme des trois sorties",
+          "unit": "A",
+          "expected": 0.08,
+          "method": "25 + 2 × 27,5 = 80 mA."
+        }
+      ]
+    },
+    {
+      "title": "Câble de mesure",
+      "task": "Un câble de 4 m transporte une sinusoïde de 5 MHz à 2 × 10⁸ m/s.",
+      "hints": [
+        "Calculez le retard.",
+        "Comparez-le à une période."
+      ],
+      "parts": [
+        {
+          "label": "Retard",
+          "unit": "s",
+          "expected": 2e-08,
+          "method": "4/(2 × 10⁸) = 20 ns."
+        },
+        {
+          "label": "Période",
+          "unit": "s",
+          "expected": 2e-07,
+          "method": "T = 1/(5 × 10⁶)."
+        },
+        {
+          "label": "Rapport retard sur période",
+          "unit": "",
+          "expected": 0.1,
+          "method": "20/200 = 0,1, le retard est sensible."
+        }
+      ]
+    },
+    {
+      "title": "Potentiels inconnus",
+      "task": "VA = 12 V, UAB = 3 V et UBC = 5 V.",
+      "hints": [
+        "Exprimez VB à partir de VA.",
+        "Appliquez ensuite la même règle à C."
+      ],
+      "parts": [
+        {
+          "label": "VB",
+          "unit": "V",
+          "expected": 9,
+          "method": "12 − 3 = 9."
+        },
+        {
+          "label": "VC",
+          "unit": "V",
+          "expected": 4,
+          "method": "9 − 5 = 4."
+        },
+        {
+          "label": "UCA",
+          "unit": "V",
+          "expected": -8,
+          "method": "4 − 12 = −8."
+        }
+      ]
+    },
+    {
+      "title": "Ligne rapide",
+      "task": "Une ligne de 2 m porte un signal à 25 MHz. La célérité vaut 2 × 10⁸ m/s.",
+      "hints": [
+        "Partez de la période.",
+        "La longueur d’onde est la distance parcourue en une période."
+      ],
+      "parts": [
+        {
+          "label": "Période",
+          "unit": "s",
+          "expected": 4e-08,
+          "method": "1/(25 × 10⁶) = 40 ns."
+        },
+        {
+          "label": "Longueur d’onde",
+          "unit": "m",
+          "expected": 8,
+          "method": "λ = vT = 8 m."
+        },
+        {
+          "label": "Rapport D/λ",
+          "unit": "",
+          "expected": 0.25,
+          "method": "2/8 = 0,25, l’ARQS est inadaptée."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      6,
+      100,
+      200
+    ],
+    "task": "Retrouvez le courant fourni par la source en calculant le courant de chacune des deux branches.",
+    "answer": "Le courant dans R₁ vaut 60 mA et celui dans R₂ vaut 30 mA. La source fournit bien 90 mA."
+  }
+}

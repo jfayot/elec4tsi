@@ -1,0 +1,366 @@
+{
+  "title": "Résonance en régime forcé",
+  "subtitle": "Sélectivité et bande passante du RLC série",
+  "subject": "Physique",
+  "prereq": "Impédances complexes et amortissement",
+  "objective": "Identifier la fréquence propre et le facteur de qualité à partir d’une courbe expérimentale.",
+  "lab": "bp",
+  "skills": [
+    "Accord",
+    "Largeur de bande",
+    "Surtension"
+  ],
+  "pitfall": "Le pic de tension sur C et le pic de courant ne se situent généralement pas à la même fréquence.",
+  "remember": "Sur la résistance d’un RLC série, mesurez la largeur à −3 dB pour trouver Q.",
+  "lesson": "**Maximiser le courant**\n\nPour une excitation d’amplitude constante, $I=U/\\sqrt{R^2+(L\\omega-1/(C\\omega))^2}$. Le courant est maximal pour $\\omega_0=1/\\sqrt{LC}$.\n\n**Mesurer la sélectivité**\n\nAux deux pulsations de demi-puissance, $I=I_{max}/\\sqrt2$. La largeur vaut $\\Delta\\omega=R/L$ et $Q=f_0/(f_2-f_1)$.\n\n**Observer la tension sur C**\n\nÀ la fréquence propre, $U_C=QU$. Un pic de tension à fréquence strictement positive existe seulement pour $Q>1/\\sqrt2$.\n\n**Exploiter une mesure**\n\nPour un pic à 2 kHz et une largeur de 100 Hz, Q vaut 20. Si la résistance totale double à L et C constants, la largeur double.",
+  "questions": [
+    {
+      "prompt": "À l’accord, quel courant pour une amplitude U ?",
+      "options": [
+        "R",
+        "QU",
+        "U/R"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Les réactances se compensent.",
+        "La réactance capacitive vaut QR.",
+        "L’impédance est réelle."
+      ]
+    },
+    {
+      "prompt": "Quelle expression est sans dimension ?",
+      "options": [
+        "R/L",
+        "f₀/Δf",
+        "R/(2πL)"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "C’est la différence des pulsations de demi-puissance.",
+        "Le facteur de qualité est un rapport de fréquences.",
+        "On divise les pulsations par 2π."
+      ]
+    },
+    {
+      "prompt": "Quel Q parmi ces valeurs donne un pic de tension à fréquence positive ?",
+      "options": [
+        "0,5",
+        "2",
+        "1/√2"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "La racine caractéristique est double.",
+        "Il dépasse 1/√2.",
+        "Le maximum quitte la fréquence nulle au-dessus de ce seuil."
+      ]
+    },
+    {
+      "prompt": "Très au-dessus de f₀, quelle réactance domine ?",
+      "options": [
+        "Nulle",
+        "Capacitive",
+        "Inductive"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Les deux termes sont opposés.",
+        "Le terme en inverse de ω domine.",
+        "Le terme en ω domine."
+      ]
+    },
+    {
+      "prompt": "À un quart de puissance, quel rapport I/Imax ?",
+      "options": [
+        "0,5",
+        "0,707 environ",
+        "1"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La racine de 0,25 vaut 0,5.",
+        "La puissance varie comme I².",
+        "Le courant atteint son maximum."
+      ]
+    },
+    {
+      "prompt": "À l’accord, quelle tension sur C en amplitude ?",
+      "options": [
+        "QU",
+        "R",
+        "U/R"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "La réactance capacitive vaut QR.",
+        "Les réactances se compensent.",
+        "L’impédance est réelle."
+      ]
+    },
+    {
+      "prompt": "Quelle est la bande en rad/s ?",
+      "options": [
+        "f₀/Δf",
+        "R/(2πL)",
+        "R/L"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le facteur de qualité est un rapport de fréquences.",
+        "On divise les pulsations par 2π.",
+        "C’est la différence des pulsations de demi-puissance."
+      ]
+    },
+    {
+      "prompt": "Quel Q est le seuil critique du régime libre ?",
+      "options": [
+        "2",
+        "0,5",
+        "1/√2"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Il dépasse 1/√2.",
+        "La racine caractéristique est double.",
+        "Le maximum quitte la fréquence nulle au-dessus de ce seuil."
+      ]
+    },
+    {
+      "prompt": "À f₀, quelle est la réactance totale ?",
+      "options": [
+        "Nulle",
+        "Inductive",
+        "Capacitive"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Les deux termes sont opposés.",
+        "Le terme en ω domine.",
+        "Le terme en inverse de ω domine."
+      ]
+    },
+    {
+      "prompt": "À demi-puissance, quel rapport I/Imax ?",
+      "options": [
+        "1",
+        "0,5",
+        "0,707 environ"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le courant atteint son maximum.",
+        "La racine de 0,25 vaut 0,5.",
+        "La puissance varie comme I²."
+      ]
+    },
+    {
+      "prompt": "À l’accord série, que vaut le module de Z ?",
+      "options": [
+        "QU",
+        "U/R",
+        "R"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La réactance capacitive vaut QR.",
+        "L’impédance est réelle.",
+        "Les réactances se compensent."
+      ]
+    },
+    {
+      "prompt": "Quelle est la bande en Hz ?",
+      "options": [
+        "R/(2πL)",
+        "R/L",
+        "f₀/Δf"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "On divise les pulsations par 2π.",
+        "C’est la différence des pulsations de demi-puissance.",
+        "Le facteur de qualité est un rapport de fréquences."
+      ]
+    },
+    {
+      "prompt": "Quel Q est la limite d’apparition du pic de tension ?",
+      "options": [
+        "2",
+        "1/√2",
+        "0,5"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Il dépasse 1/√2.",
+        "Le maximum quitte la fréquence nulle au-dessus de ce seuil.",
+        "La racine caractéristique est double."
+      ]
+    },
+    {
+      "prompt": "Très en dessous de f₀, quelle réactance domine ?",
+      "options": [
+        "Nulle",
+        "Inductive",
+        "Capacitive"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Les deux termes sont opposés.",
+        "Le terme en ω domine.",
+        "Le terme en inverse de ω domine."
+      ]
+    },
+    {
+      "prompt": "À la résonance de courant, quel rapport I/Imax ?",
+      "options": [
+        "0,5",
+        "1",
+        "0,707 environ"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "La racine de 0,25 vaut 0,5.",
+        "Le courant atteint son maximum.",
+        "La puissance varie comme I²."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Pic expérimental",
+      "task": "À 1000 Hz, le courant maximal vaut 200 mA. Les limites à demi-puissance sont espacées de 100 Hz.",
+      "hints": [
+        "Utilisez le rapport de fréquences.",
+        "À demi-puissance le courant est divisé par √2."
+      ],
+      "parts": [
+        {
+          "label": "Q",
+          "unit": "",
+          "expected": 10,
+          "method": "1000/100 = 10."
+        },
+        {
+          "label": "Courant aux limites",
+          "unit": "A",
+          "expected": 0.141421,
+          "method": "0,2/√2 ≈ 0,141."
+        },
+        {
+          "label": "Largeur en pulsation",
+          "unit": "rad/s",
+          "expected": 628.3185,
+          "method": "2π × 100 ≈ 628."
+        }
+      ]
+    },
+    {
+      "title": "Surtension",
+      "task": "À l’accord, un RLC série de 10 Ω et de Q = 8 reçoit 3 V efficaces.",
+      "hints": [
+        "À l’accord Z = R.",
+        "Les deux réactances ont le même module."
+      ],
+      "parts": [
+        {
+          "label": "Courant efficace",
+          "unit": "A",
+          "expected": 0.3,
+          "method": "3/10 = 0,3."
+        },
+        {
+          "label": "Module de la réactance de C",
+          "unit": "Ω",
+          "expected": 80,
+          "method": "QR = 80."
+        },
+        {
+          "label": "Tension efficace sur C",
+          "unit": "V",
+          "expected": 24,
+          "method": "0,3 × 80 = 24."
+        }
+      ]
+    },
+    {
+      "title": "Balayage en fréquence",
+      "task": "Les limites à demi-puissance sont 800 et 1250 Hz sur le courant d’un RLC série.",
+      "hints": [
+        "Utilisez la moyenne géométrique.",
+        "Soustrayez les deux fréquences."
+      ],
+      "parts": [
+        {
+          "label": "Fréquence propre",
+          "unit": "Hz",
+          "expected": 1000,
+          "method": "√(800 × 1250) = 1000."
+        },
+        {
+          "label": "Bande passante",
+          "unit": "Hz",
+          "expected": 450,
+          "method": "1250 − 800 = 450."
+        },
+        {
+          "label": "Q",
+          "unit": "",
+          "expected": 2.22222,
+          "method": "1000/450 ≈ 2,22."
+        }
+      ]
+    },
+    {
+      "title": "Récepteur accordé",
+      "task": "R = 5 Ω, L = 50 mH, C = 20 µF en série.",
+      "hints": [
+        "Utilisez le produit LC.",
+        "La largeur en rad/s vaut R/L."
+      ],
+      "parts": [
+        {
+          "label": "Pulsation propre",
+          "unit": "rad/s",
+          "expected": 1000,
+          "method": "1/√(0,05 × 20 µF) = 1000."
+        },
+        {
+          "label": "Bande en pulsation",
+          "unit": "rad/s",
+          "expected": 100,
+          "method": "5/0,05 = 100."
+        },
+        {
+          "label": "Q",
+          "unit": "",
+          "expected": 10,
+          "method": "1000/100 = 10."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      20,
+      10,
+      100
+    ],
+    "task": "Multipliez R par cinq. Que deviennent la position et la largeur du pic à −3 dB ?",
+    "answer": "La fréquence centrale reste proche de 159 Hz. Q passe de 5 à 1 et la bande passante est multipliée par cinq."
+  }
+}

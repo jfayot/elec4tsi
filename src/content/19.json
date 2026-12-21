@@ -1,0 +1,375 @@
+{
+  "title": "Bobines couplées et transformateur",
+  "subtitle": "Auto-induction, inductance mutuelle et rapport de spires",
+  "subject": "Physique",
+  "prereq": "Loi de Faraday et régime sinusoïdal",
+  "objective": "Écrire les équations de deux circuits couplés et exploiter un transformateur idéal.",
+  "lab": "transformer",
+  "skills": [
+    "Flux propre",
+    "Couplage",
+    "Transformation"
+  ],
+  "pitfall": "Un transformateur ordinaire exige un flux variable. La loi des tensions alternatives ne s’applique pas au continu établi.",
+  "remember": "Repérez les bornes homologues pour fixer les signes des tensions et des courants.",
+  "lesson": "**Identifier le flux propre**\n\nDans un milieu linéaire, le flux lié propre vaut $\\Phi_p=Li$. L’inductance positive donne une f.é.m. propre $-L\\,\\mathrm di/\\mathrm dt$.\n\n**Coupler deux mailles**\n\nPour deux courants entrant par les bornes homologues, $\\Phi_1=L_1 i_1+M i_2$ et $\\Phi_2=L_2 i_2+M i_1$.\n\n**Faire le bilan magnétique**\n\nLe stock vaut $W=(L_1 i_1^2+L_2 i_2^2)/2+M i_1 i_2$. Sa positivité impose $|M|\\le\\sqrt{L_1L_2}$.\n\n**Transformer une tension**\n\nLes deux enroulements idéaux partagent un même flux par spire. Faraday donne $U_2/U_1=N_2/N_1=m$ en valeurs efficaces.",
+  "questions": [
+    {
+      "prompt": "Quelle énergie pour une bobine seule ?",
+      "options": [
+        "−L di/dt",
+        "Li²/2",
+        "Li"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La dérivée du flux est opposée.",
+        "On intègre Li di.",
+        "L est le coefficient de flux propre."
+      ]
+    },
+    {
+      "prompt": "Quelle unité pour ωM ?",
+      "options": [
+        "Ω",
+        "Wb",
+        "H"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Une pulsation fois une inductance donne une impédance.",
+        "Un henry ampère vaut un weber.",
+        "Une inductance mutuelle est en henrys."
+      ]
+    },
+    {
+      "prompt": "Pour N₂ double de N₁, que vaut U₂/U₁ ?",
+      "options": [
+        "0,5",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "La tension est abaissée.",
+        "Le rapport est celui des spires.",
+        "Les tensions efficaces sont égales."
+      ]
+    },
+    {
+      "prompt": "Si la section double à N et longueur fixes, que devient L ?",
+      "options": [
+        "Divisée par deux",
+        "Multipliée par quatre",
+        "Doublée"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "L varie en inverse de la longueur.",
+        "L varie comme N².",
+        "L est proportionnelle à S."
+      ]
+    },
+    {
+      "prompt": "Pour deux bobines identiques de 4 H parfaitement couplées, quel module de M ?",
+      "options": [
+        "4 H",
+        "6 H",
+        "0 H"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "√(4 × 4) = 4.",
+        "√(4 × 9) = 6.",
+        "Aucun flux mutuel ne subsiste."
+      ]
+    },
+    {
+      "prompt": "Quelle f.é.m. propre à L constant ?",
+      "options": [
+        "Li",
+        "−L di/dt",
+        "Li²/2"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "L est le coefficient de flux propre.",
+        "La dérivée du flux est opposée.",
+        "On intègre Li di."
+      ]
+    },
+    {
+      "prompt": "Quelle unité pour M ?",
+      "options": [
+        "H",
+        "Ω",
+        "Wb"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Une inductance mutuelle est en henrys.",
+        "Une pulsation fois une inductance donne une impédance.",
+        "Un henry ampère vaut un weber."
+      ]
+    },
+    {
+      "prompt": "Pour N₂ moitié de N₁, que vaut U₂/U₁ ?",
+      "options": [
+        "2",
+        "1",
+        "0,5"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "Le rapport est celui des spires.",
+        "Les tensions efficaces sont égales.",
+        "La tension est abaissée."
+      ]
+    },
+    {
+      "prompt": "Si la longueur double à N et section fixes, que devient L ?",
+      "options": [
+        "Divisée par deux",
+        "Doublée",
+        "Multipliée par quatre"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "L varie en inverse de la longueur.",
+        "L est proportionnelle à S.",
+        "L varie comme N²."
+      ]
+    },
+    {
+      "prompt": "Que vaut la borne supérieure de la valeur absolue de M pour L₁ = 4 H et L₂ = 9 H ?",
+      "options": [
+        "0 H",
+        "6 H",
+        "4 H"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Aucun flux mutuel ne subsiste.",
+        "√(4 × 9) = 6.",
+        "√(4 × 4) = 4."
+      ]
+    },
+    {
+      "prompt": "Quel flux lié propre pour une bobine linéaire ?",
+      "options": [
+        "−L di/dt",
+        "Li²/2",
+        "Li"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La dérivée du flux est opposée.",
+        "On intègre Li di.",
+        "L est le coefficient de flux propre."
+      ]
+    },
+    {
+      "prompt": "Quelle unité pour le flux lié ?",
+      "options": [
+        "Wb",
+        "H",
+        "Ω"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Un henry ampère vaut un weber.",
+        "Une inductance mutuelle est en henrys.",
+        "Une pulsation fois une inductance donne une impédance."
+      ]
+    },
+    {
+      "prompt": "Pour autant de spires de part et d’autre, que vaut U₂/U₁ ?",
+      "options": [
+        "2",
+        "1",
+        "0,5"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Le rapport est celui des spires.",
+        "Les tensions efficaces sont égales.",
+        "La tension est abaissée."
+      ]
+    },
+    {
+      "prompt": "Si N double à géométrie fixe, que devient L ?",
+      "options": [
+        "Doublée",
+        "Multipliée par quatre",
+        "Divisée par deux"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "L est proportionnelle à S.",
+        "L varie comme N².",
+        "L varie en inverse de la longueur."
+      ]
+    },
+    {
+      "prompt": "Que vaut M sans couplage ?",
+      "options": [
+        "4 H",
+        "6 H",
+        "0 H"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "√(4 × 4) = 4.",
+        "√(4 × 9) = 6.",
+        "Aucun flux mutuel ne subsiste."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Transformateur abaisseur",
+      "task": "Primaire de 500 spires sous 20 V efficaces et secondaire de 100 spires chargé par 8 Ω. Modèle parfait.",
+      "hints": [
+        "Prenez N₂/N₁.",
+        "La charge est résistive."
+      ],
+      "parts": [
+        {
+          "label": "Rapport m",
+          "unit": "",
+          "expected": 0.2,
+          "method": "100/500 = 0,2."
+        },
+        {
+          "label": "Tension secondaire",
+          "unit": "V",
+          "expected": 4,
+          "method": "20 × 0,2 = 4."
+        },
+        {
+          "label": "Courant secondaire",
+          "unit": "A",
+          "expected": 0.5,
+          "method": "4/8 = 0,5."
+        }
+      ],
+      "trace": {
+        "experiment": "transformer",
+        "params": [
+          20,
+          500,
+          100
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Influence mutuelle",
+      "task": "L₁ = 40 mH, L₂ = 90 mH et M = 30 mH. Le courant primaire croît de 2 A en 10 ms à pente constante. Orientation concordante.",
+      "hints": [
+        "Normalisez M par √(L₁L₂).",
+        "La f.é.m. secondaire est opposée à la variation de flux."
+      ],
+      "parts": [
+        {
+          "label": "Coefficient de couplage",
+          "unit": "",
+          "expected": 0.5,
+          "method": "30/√(40 × 90) = 0,5."
+        },
+        {
+          "label": "Pente primaire",
+          "unit": "A/s",
+          "expected": 200,
+          "method": "2/0,01 = 200."
+        },
+        {
+          "label": "F.é.m. secondaire à vide",
+          "unit": "V",
+          "expected": -6,
+          "method": "−0,03 × 200 = −6."
+        }
+      ]
+    },
+    {
+      "title": "Adaptation idéale",
+      "task": "Une source de 12 V efficaces alimente le primaire de 80 spires. Le secondaire fournit 48 V et 0,25 A à une résistance.",
+      "hints": [
+        "Le rapport des tensions fixe le nombre de spires.",
+        "Conservez la puissance."
+      ],
+      "parts": [
+        {
+          "label": "Rapport m",
+          "unit": "",
+          "expected": 4,
+          "method": "48/12 = 4."
+        },
+        {
+          "label": "Nombre de spires secondaires",
+          "unit": "",
+          "expected": 320,
+          "method": "4 × 80 = 320."
+        },
+        {
+          "label": "Courant primaire efficace",
+          "unit": "A",
+          "expected": 1,
+          "method": "4 × 0,25 = 1."
+        }
+      ]
+    },
+    {
+      "title": "Bobine linéaire",
+      "task": "Une bobine idéale de 200 mH porte 3 A puis son courant s’annule linéairement en 30 ms.",
+      "hints": [
+        "Calculez le flux lié initial.",
+        "Attention au signe de la décroissance."
+      ],
+      "parts": [
+        {
+          "label": "Flux propre initial",
+          "unit": "Wb",
+          "expected": 0.6,
+          "method": "0,2 × 3 = 0,6."
+        },
+        {
+          "label": "Énergie initiale",
+          "unit": "J",
+          "expected": 0.9,
+          "method": "0,2 × 9/2 = 0,9."
+        },
+        {
+          "label": "F.é.m. propre pendant la décroissance",
+          "unit": "V",
+          "expected": 20,
+          "method": "−0,2 × (−3)/0,03 = 20."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      12,
+      100,
+      50
+    ],
+    "task": "Faites passer le secondaire de 50 à 200 spires. Comparez les tensions efficaces.",
+    "answer": "La tension secondaire passe de 6 à 24 V. Le rapport passe de 0,5 à 2, sans changer la fréquence."
+  }
+}

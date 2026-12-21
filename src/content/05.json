@@ -1,0 +1,366 @@
+{
+  "title": "Puissance et énergie",
+  "subtitle": "Effet Joule, stockage et rendement",
+  "subject": "Physique",
+  "prereq": "Tension, courant et loi d’Ohm",
+  "objective": "Établir un bilan de puissance, puis calculer une énergie sur une durée donnée.",
+  "lab": "source",
+  "skills": [
+    "Puissance",
+    "Énergie",
+    "Rendement"
+  ],
+  "pitfall": "Le kWh est une énergie. La puissance en kW doit être multipliée par une durée en heures.",
+  "remember": "Contrôlez que puissance utile et pertes reconstituent la puissance absorbée en régime permanent.",
+  "lesson": "**Écrire le bilan**\n\nEn convention récepteur $p(t)=u(t)i(t)$. La variation d’énergie stockée est l’intégrale de la puissance nette entrant dans le système.\n\n**Dissiper dans une résistance**\n\nEn remplaçant U par RI, on obtient $P_J=RI^2=U^2/R$. Une résistance positive dissipe dans les deux sens du courant.\n\n**Intégrer dans le temps**\n\nÀ puissance constante $W=P\\Delta t$. Sinon, $W=\\int p(t)\\,\\mathrm dt$ est l’aire algébrique sous la courbe.\n\n**Optimiser le transfert**\n\nPour une source de Thévenin, $P_R=E^2R/(R+r)^2$. Le rendement vaut $R/(R+r)$ pour un courant non nul.",
+  "questions": [
+    {
+      "prompt": "Quelle est la résistance sous tension U parcourue par I ?",
+      "options": [
+        "Pt",
+        "UI",
+        "U/I"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La durée multiplie la puissance.",
+        "La puissance est le produit tension courant.",
+        "La loi d’Ohm donne ce rapport."
+      ]
+    },
+    {
+      "prompt": "Quelle unité mesure la puissance ?",
+      "options": [
+        "J",
+        "W",
+        "kWh"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le joule est une énergie.",
+        "Le watt vaut un joule par seconde.",
+        "Il faut multiplier 1000 par 3600."
+      ]
+    },
+    {
+      "prompt": "Pour 80 W utiles et 100 W absorbés en régime établi, quelle fraction perdue ?",
+      "options": [
+        "100 %",
+        "20 %",
+        "80 %"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Toute la puissance est utile.",
+        "Les pertes valent 20 W.",
+        "80/100 = 0,8."
+      ]
+    },
+    {
+      "prompt": "Si R double à U fixe, que devient la puissance Joule ?",
+      "options": [
+        "Divisée par deux",
+        "Doublée",
+        "Multipliée par quatre"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "R intervient au dénominateur.",
+        "P est proportionnelle à R à courant fixé.",
+        "Le courant est au carré."
+      ]
+    },
+    {
+      "prompt": "Que vaut l’énergie de 10 W pendant 1 minute ?",
+      "options": [
+        "600 J",
+        "10 J",
+        "36 kJ"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Une minute dure 60 s.",
+        "Une seconde multiplie la puissance par un.",
+        "10 × 3600 = 36000 J."
+      ]
+    },
+    {
+      "prompt": "Que vaut P en régime continu ?",
+      "options": [
+        "UI",
+        "Pt",
+        "U/I"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "La puissance est le produit tension courant.",
+        "La durée multiplie la puissance.",
+        "La loi d’Ohm donne ce rapport."
+      ]
+    },
+    {
+      "prompt": "Quelle unité vaut un watt seconde ?",
+      "options": [
+        "W",
+        "J",
+        "kWh"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le watt vaut un joule par seconde.",
+        "Le joule est une énergie.",
+        "Il faut multiplier 1000 par 3600."
+      ]
+    },
+    {
+      "prompt": "Quel rendement pour une conversion idéale sans perte ?",
+      "options": [
+        "20 %",
+        "80 %",
+        "100 %"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "Les pertes valent 20 W.",
+        "80/100 = 0,8.",
+        "Toute la puissance est utile."
+      ]
+    },
+    {
+      "prompt": "Si I double à R fixe, que devient la puissance Joule ?",
+      "options": [
+        "Doublée",
+        "Divisée par deux",
+        "Multipliée par quatre"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "P est proportionnelle à R à courant fixé.",
+        "R intervient au dénominateur.",
+        "Le courant est au carré."
+      ]
+    },
+    {
+      "prompt": "Que vaut l’énergie de 10 W pendant 1 seconde ?",
+      "options": [
+        "10 J",
+        "600 J",
+        "36 kJ"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Une seconde multiplie la puissance par un.",
+        "Une minute dure 60 s.",
+        "10 × 3600 = 36000 J."
+      ]
+    },
+    {
+      "prompt": "Quelle énergie reçoit-on à P constante pendant t ?",
+      "options": [
+        "Pt",
+        "UI",
+        "U/I"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "La durée multiplie la puissance.",
+        "La puissance est le produit tension courant.",
+        "La loi d’Ohm donne ce rapport."
+      ]
+    },
+    {
+      "prompt": "Quelle unité vaut 3,6 MJ ?",
+      "options": [
+        "J",
+        "kWh",
+        "W"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le joule est une énergie.",
+        "Il faut multiplier 1000 par 3600.",
+        "Le watt vaut un joule par seconde."
+      ]
+    },
+    {
+      "prompt": "Pour 80 W utiles et 100 W absorbés, quel rendement ?",
+      "options": [
+        "100 %",
+        "20 %",
+        "80 %"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "Toute la puissance est utile.",
+        "Les pertes valent 20 W.",
+        "80/100 = 0,8."
+      ]
+    },
+    {
+      "prompt": "Si R double à I fixe, que devient la puissance Joule ?",
+      "options": [
+        "Multipliée par quatre",
+        "Divisée par deux",
+        "Doublée"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le courant est au carré.",
+        "R intervient au dénominateur.",
+        "P est proportionnelle à R à courant fixé."
+      ]
+    },
+    {
+      "prompt": "Que vaut l’énergie de 10 W pendant 1 heure ?",
+      "options": [
+        "600 J",
+        "36 kJ",
+        "10 J"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Une minute dure 60 s.",
+        "10 × 3600 = 36000 J.",
+        "Une seconde multiplie la puissance par un."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Résistance de chauffage",
+      "task": "Une résistance de 24 Ω est alimentée sous 12 V pendant 2 minutes.",
+      "hints": [
+        "Utilisez la loi d’Ohm.",
+        "Convertissez les minutes."
+      ],
+      "parts": [
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.5,
+          "method": "12/24 = 0,5."
+        },
+        {
+          "label": "Puissance",
+          "unit": "W",
+          "expected": 6,
+          "method": "12 × 0,5 = 6."
+        },
+        {
+          "label": "Énergie",
+          "unit": "J",
+          "expected": 720,
+          "method": "6 × 120 = 720."
+        }
+      ]
+    },
+    {
+      "title": "Chaîne de conversion",
+      "task": "Un convertisseur alimenté sous 24 V absorbe 5 A avec un rendement de 85 % en régime établi.",
+      "hints": [
+        "Commencez par l’entrée.",
+        "Le complément du rendement correspond aux pertes."
+      ],
+      "parts": [
+        {
+          "label": "Puissance absorbée",
+          "unit": "W",
+          "expected": 120,
+          "method": "24 × 5 = 120."
+        },
+        {
+          "label": "Puissance utile",
+          "unit": "W",
+          "expected": 102,
+          "method": "0,85 × 120 = 102."
+        },
+        {
+          "label": "Pertes",
+          "unit": "W",
+          "expected": 18,
+          "method": "120 − 102 = 18."
+        }
+      ]
+    },
+    {
+      "title": "Fonctionnement intermittent",
+      "task": "Un chauffage de 40 W fonctionne 15 s par minute, à puissance nulle le reste du temps. Durée totale 10 min.",
+      "hints": [
+        "Évaluez la fraction active.",
+        "Intégrez sur 600 s."
+      ],
+      "parts": [
+        {
+          "label": "Durée active totale",
+          "unit": "s",
+          "expected": 150,
+          "method": "15 × 10 = 150."
+        },
+        {
+          "label": "Énergie",
+          "unit": "J",
+          "expected": 6000,
+          "method": "40 × 150 = 6000."
+        },
+        {
+          "label": "Puissance moyenne",
+          "unit": "W",
+          "expected": 10,
+          "method": "6000/600 = 10."
+        }
+      ]
+    },
+    {
+      "title": "Ligne résistive",
+      "task": "Une source idéale de 20 V débite 2 A. Le câble présente 1 Ω aller-retour.",
+      "hints": [
+        "Calculez les pertes dans le câble.",
+        "Soustrayez-les à la puissance fournie."
+      ],
+      "parts": [
+        {
+          "label": "Pertes Joule",
+          "unit": "W",
+          "expected": 4,
+          "method": "1 × 2² = 4."
+        },
+        {
+          "label": "Puissance à la charge",
+          "unit": "W",
+          "expected": 36,
+          "method": "20 × 2 − 4 = 36."
+        },
+        {
+          "label": "Rendement en pourcentage",
+          "unit": "%",
+          "expected": 90,
+          "method": "100 × 36/40 = 90."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      12,
+      60,
+      120
+    ],
+    "task": "Déplacez le curseur de la courbe pour trouver la charge qui reçoit le plus de puissance.",
+    "answer": "Le sommet se trouve à 60 Ω. La charge reçoit 0,6 W et la résistance interne dissipe autant."
+  }
+}

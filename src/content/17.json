@@ -1,0 +1,367 @@
+{
+  "title": "Champ magnétique et forces de Laplace",
+  "subtitle": "Cartes de champ, action sur un fil et couple sur une spire",
+  "subject": "Physique",
+  "prereq": "Vecteurs, produit vectoriel et puissance",
+  "objective": "Déterminer la direction d’une force de Laplace et calculer l’action mécanique d’un champ uniforme.",
+  "lab": "flux",
+  "skills": [
+    "Champ",
+    "Force",
+    "Couple"
+  ],
+  "pitfall": "Pour calculer la force sur un conducteur, utilisez le champ extérieur et orientez le fil dans le sens du courant.",
+  "remember": "La force est maximale quand le courant est perpendiculaire au champ.",
+  "lesson": "**Interpréter une carte**\n\nLe champ $\\vec B$ est tangent aux lignes de champ. Des lignes parallèles régulièrement espacées représentent un champ uniforme.\n\n**Déplacer une barre**\n\nDans un champ uniforme, la résultante sur une barre droite vaut $\\vec F=I\\vec\\ell\\times\\vec B$. Sa norme est $|I|\\ell B\\sin\\theta$.\n\n**Faire tourner un cadre**\n\nLe moment magnétique d’un cadre de N spires est $\\vec m=NIS\\vec n$. Son couple vaut $\\vec m\\times\\vec B$.\n\n**Créer un champ tournant**\n\nDeux bobines perpendiculaires produisant $B_0\\cos(\\omega t)$ et $B_0\\sin(\\omega t)$ donnent un vecteur de norme constante.",
+  "questions": [
+    {
+      "prompt": "Quelle est l’unité du moment magnétique ?",
+      "options": [
+        "Tesla",
+        "A·m²",
+        "Newton"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le tesla caractérise B.",
+        "Il associe courant et surface.",
+        "La force est mesurée en N."
+      ]
+    },
+    {
+      "prompt": "Pour quel angle entre courant et B la force est-elle maximale ?",
+      "options": [
+        "30°",
+        "0°",
+        "90°"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le sinus vaut 0,5.",
+        "Les vecteurs sont parallèles.",
+        "Le sinus vaut un."
+      ]
+    },
+    {
+      "prompt": "Quel équilibre a un moment opposé à B ?",
+      "options": [
+        "Stable",
+        "Couple maximal",
+        "Instable"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "Un faible écart provoque un rappel.",
+        "La norme est mB.",
+        "Un faible écart éloigne de l’opposition."
+      ]
+    },
+    {
+      "prompt": "Que donne la tangente orientée à une ligne de champ ?",
+      "options": [
+        "Terrestre",
+        "Direction et sens de B",
+        "Au centre intérieur"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "La Terre crée un champ faible.",
+        "Le vecteur local suit la ligne.",
+        "Les effets de bord sont faibles."
+      ]
+    },
+    {
+      "prompt": "Si le courant seul est inversé, que fait la force ?",
+      "options": [
+        "Elle s’inverse",
+        "Elle reste identique",
+        "Elle double"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La force dépend linéairement de I.",
+        "Les deux signes se compensent.",
+        "La force est proportionnelle à la longueur."
+      ]
+    },
+    {
+      "prompt": "Quelle est l’unité du champ B ?",
+      "options": [
+        "Tesla",
+        "Newton",
+        "A·m²"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le tesla caractérise B.",
+        "La force est mesurée en N.",
+        "Il associe courant et surface."
+      ]
+    },
+    {
+      "prompt": "Pour quel angle aigu la force vaut-elle la moitié du maximum ?",
+      "options": [
+        "90°",
+        "30°",
+        "0°"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le sinus vaut un.",
+        "Le sinus vaut 0,5.",
+        "Les vecteurs sont parallèles."
+      ]
+    },
+    {
+      "prompt": "Que donne un moment perpendiculaire à B ?",
+      "options": [
+        "Instable",
+        "Stable",
+        "Couple maximal"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "Un faible écart éloigne de l’opposition.",
+        "Un faible écart provoque un rappel.",
+        "La norme est mB."
+      ]
+    },
+    {
+      "prompt": "Quel champ est typiquement de quelques dizaines de µT ?",
+      "options": [
+        "Au centre intérieur",
+        "Direction et sens de B",
+        "Terrestre"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Les effets de bord sont faibles.",
+        "Le vecteur local suit la ligne.",
+        "La Terre crée un champ faible."
+      ]
+    },
+    {
+      "prompt": "Si le courant et B sont inversés ensemble, que fait la force ?",
+      "options": [
+        "Elle reste identique",
+        "Elle s’inverse",
+        "Elle double"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Les deux signes se compensent.",
+        "La force dépend linéairement de I.",
+        "La force est proportionnelle à la longueur."
+      ]
+    },
+    {
+      "prompt": "Quelle est l’unité de force ?",
+      "options": [
+        "Tesla",
+        "Newton",
+        "A·m²"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le tesla caractérise B.",
+        "La force est mesurée en N.",
+        "Il associe courant et surface."
+      ]
+    },
+    {
+      "prompt": "Pour quel angle proposé la force est-elle nulle ?",
+      "options": [
+        "30°",
+        "0°",
+        "90°"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le sinus vaut 0,5.",
+        "Les vecteurs sont parallèles.",
+        "Le sinus vaut un."
+      ]
+    },
+    {
+      "prompt": "Quel équilibre a un moment parallèle et de même sens que B ?",
+      "options": [
+        "Stable",
+        "Instable",
+        "Couple maximal"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Un faible écart provoque un rappel.",
+        "Un faible écart éloigne de l’opposition.",
+        "La norme est mB."
+      ]
+    },
+    {
+      "prompt": "Où se trouve une zone presque uniforme pour une bobine longue ?",
+      "options": [
+        "Au centre intérieur",
+        "Direction et sens de B",
+        "Terrestre"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Les effets de bord sont faibles.",
+        "Le vecteur local suit la ligne.",
+        "La Terre crée un champ faible."
+      ]
+    },
+    {
+      "prompt": "Si on double seulement la longueur active, que fait la force en champ uniforme ?",
+      "options": [
+        "Elle s’inverse",
+        "Elle reste identique",
+        "Elle double"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "La force dépend linéairement de I.",
+        "Les deux signes se compensent.",
+        "La force est proportionnelle à la longueur."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Rails de Laplace",
+      "task": "Une barre de 0,2 m porte 3 A dans 0,5 T perpendiculairement. Elle avance à 2 m/s dans le sens de la force pendant 4 s.",
+      "hints": [
+        "Utilisez BℓI.",
+        "La puissance vaut Fv."
+      ],
+      "parts": [
+        {
+          "label": "Force",
+          "unit": "N",
+          "expected": 0.3,
+          "method": "0,5 × 0,2 × 3 = 0,3."
+        },
+        {
+          "label": "Puissance",
+          "unit": "W",
+          "expected": 0.6,
+          "method": "0,3 × 2 = 0,6."
+        },
+        {
+          "label": "Travail",
+          "unit": "J",
+          "expected": 2.4,
+          "method": "0,6 × 4 = 2,4."
+        }
+      ]
+    },
+    {
+      "title": "Cadre rectangulaire",
+      "task": "Un cadre de 50 spires de 20 cm² porte 2 A. Le champ vaut 0,4 T.",
+      "hints": [
+        "Convertissez la surface.",
+        "Le couple maximal vaut mB."
+      ],
+      "parts": [
+        {
+          "label": "Surface d’une spire",
+          "unit": "m²",
+          "expected": 0.002,
+          "method": "20 × 10⁻⁴ = 0,002."
+        },
+        {
+          "label": "Moment magnétique",
+          "unit": "A·m²",
+          "expected": 0.2,
+          "method": "50 × 2 × 0,002 = 0,2."
+        },
+        {
+          "label": "Couple maximal",
+          "unit": "N·m",
+          "expected": 0.08,
+          "method": "0,2 × 0,4 = 0,08."
+        }
+      ]
+    },
+    {
+      "title": "Fil incliné",
+      "task": "Fil de 0,5 m sous 4 A dans 0,2 T. L’angle vaut 30°. Déplacement de 0,1 m suivant la force.",
+      "hints": [
+        "Distinguez maximum et valeur réelle.",
+        "Utilisez sin 30°."
+      ],
+      "parts": [
+        {
+          "label": "Force maximale à 90°",
+          "unit": "N",
+          "expected": 0.4,
+          "method": "0,5 × 4 × 0,2 = 0,4."
+        },
+        {
+          "label": "Force réelle",
+          "unit": "N",
+          "expected": 0.2,
+          "method": "0,4 × 0,5 = 0,2."
+        },
+        {
+          "label": "Travail",
+          "unit": "J",
+          "expected": 0.02,
+          "method": "0,2 × 0,1 = 0,02."
+        }
+      ]
+    },
+    {
+      "title": "Rotor aimanté",
+      "task": "Un moment de 0,6 A·m² fait 30° avec un champ de 0,5 T. Le rotor tourne à 20 rad/s dans le sens du couple.",
+      "hints": [
+        "Calculez le couple maximal.",
+        "Projetez avec le sinus."
+      ],
+      "parts": [
+        {
+          "label": "Couple maximal",
+          "unit": "N·m",
+          "expected": 0.3,
+          "method": "0,6 × 0,5 = 0,3."
+        },
+        {
+          "label": "Couple instantané",
+          "unit": "N·m",
+          "expected": 0.15,
+          "method": "0,3 sin 30° = 0,15."
+        },
+        {
+          "label": "Puissance instantanée",
+          "unit": "W",
+          "expected": 3,
+          "method": "0,15 × 20 = 3."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      100,
+      50,
+      50,
+      50
+    ],
+    "task": "Doublez le champ. Que devient le flux maximal à géométrie et vitesse inchangées ?",
+    "answer": "Le flux lié maximal passe de 25 à 50 mWb. La force sur une barre de longueur et de courant fixés, perpendiculaire au champ, doublerait également."
+  }
+}

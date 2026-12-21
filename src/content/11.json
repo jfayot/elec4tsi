@@ -1,0 +1,377 @@
+{
+  "title": "Sinusoïdes et nombres complexes",
+  "subtitle": "Amplitude, phase, retard et représentation de Fresnel",
+  "subject": "Physique",
+  "prereq": "Trigonométrie et nombres complexes",
+  "objective": "Passer d’une mesure temporelle à une amplitude complexe et additionner deux signaux synchrones.",
+  "lab": "scope",
+  "skills": [
+    "Période",
+    "Phase",
+    "Complexes"
+  ],
+  "pitfall": "Un retard positif correspond à une phase négative pour la sortie si la convention choisie est exp(jωt).",
+  "remember": "Précisez la référence de phase et gardez la même convention d’amplitude pour tous les signaux.",
+  "lesson": "**Décrire une sinusoïde**\n\nPour $u(t)=U_m\\cos(\\omega t+\\varphi)$, la pulsation vaut $\\omega=2\\pi f$ et la période $T=1/f$.\n\n**Mesurer un déphasage**\n\nSi B reproduit A avec un retard Δt, $\\varphi_B-\\varphi_A=-360°\\Delta t/T$ modulo 360°.\n\n**Passer aux complexes**\n\nAvec $j^2=-1$, l’amplitude complexe crête est $\\underline U=U_me^{j\\varphi}$. Le signal réel est la partie réelle de $\\underline Ue^{j\\omega t}$.\n\n**Additionner des signaux**\n\nÀ fréquence identique, additionnez les parties réelles puis les parties imaginaires.",
+  "questions": [
+    {
+      "prompt": "Quelle expression donne T ?",
+      "options": [
+        "1/T",
+        "2π/ω",
+        "2π/T"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Une période correspond à un cycle.",
+        "La phase avance de 2π par période.",
+        "Un tour représente 2π radians."
+      ]
+    },
+    {
+      "prompt": "Un retard de T/4 correspond à quelle phase principale ?",
+      "options": [
+        "90°",
+        "0°",
+        "−90°"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le signal est en quadrature avance.",
+        "Le décalage est un tour entier.",
+        "Le signal est en quadrature retard."
+      ]
+    },
+    {
+      "prompt": "Que vaut 1/j ?",
+      "options": [
+        "−j",
+        "1",
+        "−1"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Le produit de j et −j vaut 1.",
+        "Le carré de −1 vaut 1.",
+        "C’est la définition de j."
+      ]
+    },
+    {
+      "prompt": "Pour 1 kHz, quelle période ?",
+      "options": [
+        "20 ms",
+        "1 ms",
+        "10 ms"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "1/50 = 0,02 s.",
+        "1/1000 = 0,001 s.",
+        "1/100 = 0,01 s."
+      ]
+    },
+    {
+      "prompt": "En XY, deux sinus centrés en phase donnent quoi ?",
+      "options": [
+        "Droite croissante",
+        "Droite décroissante",
+        "Cercle"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Le rapport est positif constant.",
+        "Le rapport est négatif constant.",
+        "Le carré du sinus plus celui du cosinus vaut un."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne f ?",
+      "options": [
+        "1/T",
+        "2π/T",
+        "2π/ω"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Une période correspond à un cycle.",
+        "Un tour représente 2π radians.",
+        "La phase avance de 2π par période."
+      ]
+    },
+    {
+      "prompt": "Une avance de T/4 donne quelle phase principale ?",
+      "options": [
+        "−90°",
+        "0°",
+        "90°"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le signal est en quadrature retard.",
+        "Le décalage est un tour entier.",
+        "Le signal est en quadrature avance."
+      ]
+    },
+    {
+      "prompt": "Que vaut j⁴ ?",
+      "options": [
+        "1",
+        "−j",
+        "−1"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Le carré de −1 vaut 1.",
+        "Le produit de j et −j vaut 1.",
+        "C’est la définition de j."
+      ]
+    },
+    {
+      "prompt": "Pour 50 Hz, quelle période ?",
+      "options": [
+        "10 ms",
+        "1 ms",
+        "20 ms"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "1/100 = 0,01 s.",
+        "1/1000 = 0,001 s.",
+        "1/50 = 0,02 s."
+      ]
+    },
+    {
+      "prompt": "En XY, deux sinus centrés en opposition donnent quoi ?",
+      "options": [
+        "Cercle",
+        "Droite décroissante",
+        "Droite croissante"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le carré du sinus plus celui du cosinus vaut un.",
+        "Le rapport est négatif constant.",
+        "Le rapport est positif constant."
+      ]
+    },
+    {
+      "prompt": "Quelle expression donne ω ?",
+      "options": [
+        "2π/T",
+        "1/T",
+        "2π/ω"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Un tour représente 2π radians.",
+        "Une période correspond à un cycle.",
+        "La phase avance de 2π par période."
+      ]
+    },
+    {
+      "prompt": "Un décalage d’une période donne quelle phase principale ?",
+      "options": [
+        "90°",
+        "0°",
+        "−90°"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Le signal est en quadrature avance.",
+        "Le décalage est un tour entier.",
+        "Le signal est en quadrature retard."
+      ]
+    },
+    {
+      "prompt": "Que vaut j² ?",
+      "options": [
+        "−j",
+        "−1",
+        "1"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Le produit de j et −j vaut 1.",
+        "C’est la définition de j.",
+        "Le carré de −1 vaut 1."
+      ]
+    },
+    {
+      "prompt": "Pour 100 Hz, quelle période ?",
+      "options": [
+        "10 ms",
+        "1 ms",
+        "20 ms"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "1/100 = 0,01 s.",
+        "1/1000 = 0,001 s.",
+        "1/50 = 0,02 s."
+      ]
+    },
+    {
+      "prompt": "En XY à échelles et amplitudes égales, deux sinus en quadrature donnent quoi ?",
+      "options": [
+        "Droite croissante",
+        "Droite décroissante",
+        "Cercle"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Le rapport est positif constant.",
+        "Le rapport est négatif constant.",
+        "Le carré du sinus plus celui du cosinus vaut un."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Balayage",
+      "task": "Un sinus centré de 8 V crête à crête effectue 5 périodes en 25 ms.",
+      "hints": [
+        "Divisez par cinq.",
+        "Utilisez le demi-écart des extrêmes."
+      ],
+      "parts": [
+        {
+          "label": "Période",
+          "unit": "s",
+          "expected": 0.005,
+          "method": "25/5 = 5 ms."
+        },
+        {
+          "label": "Fréquence",
+          "unit": "Hz",
+          "expected": 200,
+          "method": "1/0,005 = 200."
+        },
+        {
+          "label": "Amplitude",
+          "unit": "V",
+          "expected": 4,
+          "method": "8/2 = 4."
+        }
+      ]
+    },
+    {
+      "title": "Sortie retardée",
+      "task": "Les voies A et B ont la même fréquence. Mesurez le retard de B sur A entre deux passages à zéro de pente positive, puis déduisez le déphasage.",
+      "hints": [
+        "Calculez la période.",
+        "Un retard donne une phase négative."
+      ],
+      "parts": [
+        {
+          "label": "Période",
+          "unit": "s",
+          "expected": 0.0025,
+          "method": "Deux passages à zéro de même pente sont espacés de 2,5 ms sur A."
+        },
+        {
+          "label": "Retard en fraction de période",
+          "unit": "",
+          "expected": 0.2,
+          "method": "B passe à zéro en montant à 0,5 ms au lieu de 0 ms pour A. Le rapport vaut 0,5/2,5 = 0,2."
+        },
+        {
+          "label": "Phase de B par rapport à A",
+          "unit": "°",
+          "expected": -72,
+          "method": "−360 × 0,2 = −72."
+        }
+      ],
+      "trace": {
+        "experiment": "scope",
+        "params": [
+          400,
+          3,
+          3,
+          -72
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Somme de Fresnel",
+      "task": "Deux tensions de même fréquence ont des amplitudes crêtes de 5 V à 0° et 12 V à 90°.",
+      "hints": [
+        "Projetez les deux vecteurs.",
+        "Appliquez Pythagore."
+      ],
+      "parts": [
+        {
+          "label": "Partie réelle de la somme",
+          "unit": "V",
+          "expected": 5,
+          "method": "5 cos 0° + 12 cos 90° = 5."
+        },
+        {
+          "label": "Partie imaginaire",
+          "unit": "V",
+          "expected": 12,
+          "method": "5 sin 0° + 12 sin 90° = 12."
+        },
+        {
+          "label": "Module",
+          "unit": "V",
+          "expected": 13,
+          "method": "√(25 + 144) = 13."
+        }
+      ]
+    },
+    {
+      "title": "Avance temporelle",
+      "task": "Un sinus réalise 10 périodes en 50 ms. Sa sortie est en avance de 45°.",
+      "hints": [
+        "Trouvez T puis f.",
+        "L’avance vaut un huitième de période."
+      ],
+      "parts": [
+        {
+          "label": "Période",
+          "unit": "s",
+          "expected": 0.005,
+          "method": "0,05/10 = 0,005."
+        },
+        {
+          "label": "Fréquence",
+          "unit": "Hz",
+          "expected": 200,
+          "method": "1/0,005 = 200."
+        },
+        {
+          "label": "Durée positive de l’avance",
+          "unit": "s",
+          "expected": 0.000625,
+          "method": "0,005 × 45/360 = 625 µs."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      100,
+      3,
+      3,
+      90
+    ],
+    "task": "Comparez les maxima de A et B. Inversez le signe de la phase de B.",
+    "answer": "À +90°, B est en avance de 2,5 ms. À −90°, elle est en retard de la même durée."
+  }
+}

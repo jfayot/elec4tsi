@@ -1,0 +1,366 @@
+{
+  "title": "Charge, courant et tension",
+  "subtitle": "Orienter les grandeurs et lire un schéma",
+  "subject": "Physique",
+  "prereq": "Puissances de dix et nombres relatifs",
+  "objective": "Passer d’un déplacement de charges à un courant et déterminer si un dipôle reçoit ou fournit de l’énergie.",
+  "lab": "series",
+  "skills": [
+    "Débit de charge",
+    "Potentiels",
+    "Conventions"
+  ],
+  "pitfall": "Une intensité négative indique un sens réel opposé à la flèche choisie. Gardez cette flèche pendant tout le calcul.",
+  "remember": "Fixez la masse et les orientations avant de remplacer les symboles par des nombres.",
+  "lesson": "**Compter les charges**\n\nL’intensité mesure un débit algébrique de charge, $i=\\mathrm dq/\\mathrm dt$. Pour un courant constant, $\\Delta q=I\\Delta t$.\n\n**Choisir une référence**\n\nLa tension $u_{AB}=V_A-V_B$ se représente par une flèche de B vers A. La masse fixe le zéro des potentiels.\n\n**Déterminer le sens du transfert**\n\nEn convention récepteur le courant entre par la borne positive de la tension. La puissance reçue est $p=ui$. En convention générateur, $ui$ exprime la puissance fournie.\n\n**Vérifier un résultat**\n\nUn ampère correspond à un coulomb par seconde. Un volt correspond à un joule par coulomb.",
+  "questions": [
+    {
+      "prompt": "Quel est le nom du coulomb par seconde ?",
+      "options": [
+        "Coulomb",
+        "Volt",
+        "Ampère"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le coulomb mesure une quantité d’électricité.",
+        "Le volt mesure une différence de potentiel.",
+        "L’ampère mesure le débit de charge."
+      ]
+    },
+    {
+      "prompt": "A vaut 5 V et B vaut 2 V. Que vaut UAA ?",
+      "options": [
+        "0 V",
+        "−3 V",
+        "3 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Un point est au même potentiel que lui-même.",
+        "Changer l’ordre change le signe.",
+        "On soustrait 2 V à 5 V."
+      ]
+    },
+    {
+      "prompt": "En convention récepteur, que signifie ui positif ?",
+      "options": [
+        "Transfert instantané nul",
+        "Fourniture",
+        "Absorption"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "Un produit nul annule la puissance instantanée.",
+        "Le transfert s’effectue vers le circuit.",
+        "Le dipôle reçoit de l’énergie."
+      ]
+    },
+    {
+      "prompt": "Quelle charge porte un proton ?",
+      "options": [
+        "0",
+        "+e",
+        "−e"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Les charges positives et négatives se compensent.",
+        "Le proton porte une charge élémentaire positive.",
+        "Un électron est un porteur négatif."
+      ]
+    },
+    {
+      "prompt": "Comment mesurer le potentiel de A avec un voltmètre ?",
+      "options": [
+        "COM sur A et V à la masse",
+        "V sur A et COM à la masse",
+        "Les deux bornes sur A"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "On lirait −VA.",
+        "La lecture vaut VA − 0.",
+        "On lirait VA − VA, soit zéro."
+      ]
+    },
+    {
+      "prompt": "Quelle unité correspond à un joule par coulomb ?",
+      "options": [
+        "Coulomb",
+        "Volt",
+        "Ampère"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le coulomb mesure une quantité d’électricité.",
+        "Le volt mesure une différence de potentiel.",
+        "L’ampère mesure le débit de charge."
+      ]
+    },
+    {
+      "prompt": "A vaut 5 V et B vaut 2 V. Que vaut UAB ?",
+      "options": [
+        "3 V",
+        "0 V",
+        "−3 V"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "On soustrait 2 V à 5 V.",
+        "Un point est au même potentiel que lui-même.",
+        "Changer l’ordre change le signe."
+      ]
+    },
+    {
+      "prompt": "En convention récepteur, que signifie ui négatif ?",
+      "options": [
+        "Fourniture",
+        "Transfert instantané nul",
+        "Absorption"
+      ],
+      "answer": 0,
+      "skill": 2,
+      "explanations": [
+        "Le transfert s’effectue vers le circuit.",
+        "Un produit nul annule la puissance instantanée.",
+        "Le dipôle reçoit de l’énergie."
+      ]
+    },
+    {
+      "prompt": "Quelle charge nette porte un atome neutre ?",
+      "options": [
+        "−e",
+        "+e",
+        "0"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Un électron est un porteur négatif.",
+        "Le proton porte une charge élémentaire positive.",
+        "Les charges positives et négatives se compensent."
+      ]
+    },
+    {
+      "prompt": "Que se passe-t-il si on ajoute 3 V à tous les potentiels ?",
+      "options": [
+        "UAB augmente de 6 V",
+        "UAB augmente de 3 V",
+        "UAB ne change pas"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "Les décalages se soustraient dans une différence de potentiel.",
+        "Cela supposerait que seul VA augmente.",
+        "Les deux décalages se compensent dans VA − VB."
+      ]
+    },
+    {
+      "prompt": "Quelle est l’unité de charge ?",
+      "options": [
+        "Volt",
+        "Ampère",
+        "Coulomb"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le volt mesure une différence de potentiel.",
+        "L’ampère mesure le débit de charge.",
+        "Le coulomb mesure une quantité d’électricité."
+      ]
+    },
+    {
+      "prompt": "A vaut 5 V et B vaut 2 V. Que vaut UBA ?",
+      "options": [
+        "0 V",
+        "−3 V",
+        "3 V"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "Un point est au même potentiel que lui-même.",
+        "Changer l’ordre change le signe.",
+        "On soustrait 2 V à 5 V."
+      ]
+    },
+    {
+      "prompt": "Que signifie ui nul à un instant ?",
+      "options": [
+        "Absorption",
+        "Transfert instantané nul",
+        "Fourniture"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Le dipôle reçoit de l’énergie.",
+        "Un produit nul annule la puissance instantanée.",
+        "Le transfert s’effectue vers le circuit."
+      ]
+    },
+    {
+      "prompt": "Quelle charge porte un électron ?",
+      "options": [
+        "+e",
+        "0",
+        "−e"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le proton porte une charge élémentaire positive.",
+        "Les charges positives et négatives se compensent.",
+        "Un électron est un porteur négatif."
+      ]
+    },
+    {
+      "prompt": "Un voltmètre indique −2 V avec COM sur B et V sur A. Que peut-on conclure ?",
+      "options": [
+        "A est 2 V plus bas que B",
+        "A est 2 V plus haut que B",
+        "B est forcément la masse"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La mesure donne VA − VB = −2 V.",
+        "Cette situation donnerait +2 V.",
+        "La borne COM peut être reliée à un point de potentiel quelconque dans ce modèle."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Une LED témoin",
+      "task": "Une LED reçoit 18 mA pendant 40 s sous 2 V.",
+      "hints": [
+        "Convertissez les milliampères.",
+        "Le courant est constant."
+      ],
+      "parts": [
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.018,
+          "method": "18 mA = 18 × 10⁻³ A."
+        },
+        {
+          "label": "Charge transférée",
+          "unit": "C",
+          "expected": 0.72,
+          "method": "Q = It = 0,018 × 40."
+        },
+        {
+          "label": "Puissance reçue",
+          "unit": "W",
+          "expected": 0.036,
+          "method": "P = UI = 2 × 0,018."
+        }
+      ]
+    },
+    {
+      "title": "Une batterie en charge",
+      "task": "Une batterie reçoit 720 C en 3 minutes à courant constant. Ses bornes sont à 14 V et 2 V.",
+      "hints": [
+        "Exprimez la durée en secondes.",
+        "Orientez la tension de la borne basse vers la borne haute."
+      ],
+      "parts": [
+        {
+          "label": "Durée",
+          "unit": "s",
+          "expected": 180,
+          "method": "t = 3 × 60."
+        },
+        {
+          "label": "Intensité reçue",
+          "unit": "A",
+          "expected": 4,
+          "method": "I = Q/t = 720/180."
+        },
+        {
+          "label": "Tension positive",
+          "unit": "V",
+          "expected": 12,
+          "method": "U = 14 − 2."
+        }
+      ]
+    },
+    {
+      "title": "Balise autonome",
+      "task": "Une balise absorbe 0,6 C en 30 s à courant constant. Sa borne positive vaut 4 V et sa borne négative −1 V.",
+      "hints": [
+        "Soustrayez les potentiels.",
+        "Divisez la charge par la durée."
+      ],
+      "parts": [
+        {
+          "label": "Tension",
+          "unit": "V",
+          "expected": 5,
+          "method": "U = 4 − (−1)."
+        },
+        {
+          "label": "Courant",
+          "unit": "A",
+          "expected": 0.02,
+          "method": "I = 0,6/30."
+        },
+        {
+          "label": "Puissance reçue",
+          "unit": "W",
+          "expected": 0.1,
+          "method": "P = 5 × 0,02."
+        }
+      ]
+    },
+    {
+      "title": "Courant inversé",
+      "task": "En convention récepteur, A est la borne d’entrée choisie. VA = 2 V et VB = −4 V. La charge algébrique entrante vaut −3 C en 6 s à courant constant.",
+      "hints": [
+        "Gardez le signe de la charge.",
+        "La puissance reçue peut être négative."
+      ],
+      "parts": [
+        {
+          "label": "Tension UAB",
+          "unit": "V",
+          "expected": 6,
+          "method": "UAB = 2 − (−4)."
+        },
+        {
+          "label": "Courant entrant",
+          "unit": "A",
+          "expected": -0.5,
+          "method": "I = −3/6."
+        },
+        {
+          "label": "Puissance reçue",
+          "unit": "W",
+          "expected": -3,
+          "method": "P = 6 × (−0,5), le dipôle fournit 3 W."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      6,
+      100,
+      200
+    ],
+    "task": "Combien de charge traverse le fil en 10 s sous 6 V ? Doublez ensuite la source.",
+    "answer": "Le courant passe de 20 à 40 mA. En 10 s, la charge passe de 0,20 à 0,40 C."
+  }
+}

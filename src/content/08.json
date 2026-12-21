@@ -1,0 +1,375 @@
+{
+  "title": "Bobine et circuit RL",
+  "subtitle": "Établissement du courant et énergie magnétique",
+  "subject": "Physique",
+  "prereq": "Loi des mailles et exponentielle",
+  "objective": "Prévoir le courant dans une bobine réelle lors d’un changement de tension.",
+  "lab": "rl",
+  "skills": [
+    "Inductance",
+    "Constante de temps",
+    "Stockage"
+  ],
+  "pitfall": "Une bobine réelle conserve sa résistance de cuivre en régime établi.",
+  "remember": "Le courant est continu. La tension inductive peut changer brutalement.",
+  "lesson": "**Écrire le modèle**\n\nL’inductance idéale vérifie $u_L=L\\,\\mathrm di/\\mathrm dt$ en convention récepteur. Une bobine réelle ajoute une résistance série r.\n\n**Déterminer le courant**\n\nPour une maille série, $Li'+R_{tot}i=E$ avec $R_{tot}=R+r$. La constante de temps vaut $\\tau=L/R_{tot}$.\n\n**Expliquer la décroissance**\n\nQuand E devient nulle et que la boucle reste fermée, le courant décroît exponentiellement à partir de sa valeur initiale.\n\n**Identifier L**\n\nMesurez la tension d’une résistance série connue pour suivre le courant. Relevez les instants correspondant à 0 et 63,2 % de la montée.",
+  "questions": [
+    {
+      "prompt": "Quelle grandeur vaut Li²/2 ?",
+      "options": [
+        "ri",
+        "L di/dt",
+        "Énergie magnétique"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Le cuivre est résistif.",
+        "La tension dépend de la dérivée.",
+        "C’est l’intégrale de la puissance inductive."
+      ]
+    },
+    {
+      "prompt": "Quel rapport donne τ ?",
+      "options": [
+        "L/R",
+        "E/L",
+        "E/R"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "Une inductance divisée par une résistance donne un temps.",
+        "La tension est initialement inductive.",
+        "La dérivée du courant est nulle."
+      ]
+    },
+    {
+      "prompt": "Si L double à i fixe, que devient le stock ?",
+      "options": [
+        "Il est inchangé",
+        "Il double",
+        "Il quadruple"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "Le carré efface le signe.",
+        "La dépendance en L est linéaire.",
+        "Le courant est au carré."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur s’exprime en henrys ?",
+      "options": [
+        "Le courant",
+        "La tension",
+        "L’inductance"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "Sa dérivée est bornée.",
+        "La pente du courant peut changer.",
+        "Le henry vaut V·s/A."
+      ]
+    },
+    {
+      "prompt": "Pour L = 100 mH et R = 10 Ω, que vaut τ ?",
+      "options": [
+        "1 ms",
+        "10 ms",
+        "100 ms"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "0,1/100 = 0,001 s.",
+        "0,1/10 = 0,01 s.",
+        "1/10 = 0,1 s."
+      ]
+    },
+    {
+      "prompt": "Quelle relation décrit la tension inductive ?",
+      "options": [
+        "L di/dt",
+        "ri",
+        "Énergie magnétique"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "La tension dépend de la dérivée.",
+        "Le cuivre est résistif.",
+        "C’est l’intégrale de la puissance inductive."
+      ]
+    },
+    {
+      "prompt": "Quel rapport donne le courant établi ?",
+      "options": [
+        "E/R",
+        "L/R",
+        "E/L"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La dérivée du courant est nulle.",
+        "Une inductance divisée par une résistance donne un temps.",
+        "La tension est initialement inductive."
+      ]
+    },
+    {
+      "prompt": "Si le courant change de signe à module constant, que devient le stock ?",
+      "options": [
+        "Il double",
+        "Il est inchangé",
+        "Il quadruple"
+      ],
+      "answer": 1,
+      "skill": 2,
+      "explanations": [
+        "La dépendance en L est linéaire.",
+        "Le carré efface le signe.",
+        "Le courant est au carré."
+      ]
+    },
+    {
+      "prompt": "Que conserve la bobine à tension bornée lors d’une commutation ?",
+      "options": [
+        "La tension",
+        "L’inductance",
+        "Le courant"
+      ],
+      "answer": 2,
+      "skill": 0,
+      "explanations": [
+        "La pente du courant peut changer.",
+        "Le henry vaut V·s/A.",
+        "Sa dérivée est bornée."
+      ]
+    },
+    {
+      "prompt": "Pour L = 100 mH et R = 100 Ω, que vaut τ ?",
+      "options": [
+        "100 ms",
+        "10 ms",
+        "1 ms"
+      ],
+      "answer": 2,
+      "skill": 1,
+      "explanations": [
+        "1/10 = 0,1 s.",
+        "0,1/10 = 0,01 s.",
+        "0,1/100 = 0,001 s."
+      ]
+    },
+    {
+      "prompt": "Quelle chute traduit le cuivre ?",
+      "options": [
+        "ri",
+        "L di/dt",
+        "Énergie magnétique"
+      ],
+      "answer": 0,
+      "skill": 0,
+      "explanations": [
+        "Le cuivre est résistif.",
+        "La tension dépend de la dérivée.",
+        "C’est l’intégrale de la puissance inductive."
+      ]
+    },
+    {
+      "prompt": "Quel rapport donne la pente initiale à courant nul ?",
+      "options": [
+        "E/L",
+        "E/R",
+        "L/R"
+      ],
+      "answer": 0,
+      "skill": 1,
+      "explanations": [
+        "La tension est initialement inductive.",
+        "La dérivée du courant est nulle.",
+        "Une inductance divisée par une résistance donne un temps."
+      ]
+    },
+    {
+      "prompt": "Si i double à L fixe, que devient le stock ?",
+      "options": [
+        "Il est inchangé",
+        "Il double",
+        "Il quadruple"
+      ],
+      "answer": 2,
+      "skill": 2,
+      "explanations": [
+        "Le carré efface le signe.",
+        "La dépendance en L est linéaire.",
+        "Le courant est au carré."
+      ]
+    },
+    {
+      "prompt": "Quelle grandeur peut sauter aux bornes de la bobine idéale ?",
+      "options": [
+        "L’inductance",
+        "La tension",
+        "Le courant"
+      ],
+      "answer": 1,
+      "skill": 0,
+      "explanations": [
+        "Le henry vaut V·s/A.",
+        "La pente du courant peut changer.",
+        "Sa dérivée est bornée."
+      ]
+    },
+    {
+      "prompt": "Pour L = 1 H et R = 10 Ω, que vaut τ ?",
+      "options": [
+        "10 ms",
+        "100 ms",
+        "1 ms"
+      ],
+      "answer": 1,
+      "skill": 1,
+      "explanations": [
+        "0,1/10 = 0,01 s.",
+        "1/10 = 0,1 s.",
+        "0,1/100 = 0,001 s."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "title": "Échelon de tension",
+      "task": "Une maille de 100 mH et 20 Ω reçoit 10 V à partir du repos.",
+      "hints": [
+        "Calculez L/R.",
+        "Le courant final vaut E/R."
+      ],
+      "parts": [
+        {
+          "label": "Constante de temps",
+          "unit": "s",
+          "expected": 0.005,
+          "method": "0,1/20 = 0,005."
+        },
+        {
+          "label": "Courant final",
+          "unit": "A",
+          "expected": 0.5,
+          "method": "10/20 = 0,5."
+        },
+        {
+          "label": "Courant à τ",
+          "unit": "A",
+          "expected": 0.31606,
+          "method": "0,5 × (1 − exp(−1)) ≈ 0,316."
+        }
+      ],
+      "trace": {
+        "experiment": "rl",
+        "params": [
+          10,
+          20,
+          100
+        ],
+        "plot": 0
+      }
+    },
+    {
+      "title": "Bobine réelle",
+      "task": "Une bobine de 200 mH et 5 Ω est en série avec 15 Ω sous 12 V.",
+      "hints": [
+        "Ajoutez la résistance de cuivre.",
+        "Le cuivre dissipe ri²."
+      ],
+      "parts": [
+        {
+          "label": "Résistance totale",
+          "unit": "Ω",
+          "expected": 20,
+          "method": "5 + 15 = 20."
+        },
+        {
+          "label": "Courant établi",
+          "unit": "A",
+          "expected": 0.6,
+          "method": "12/20 = 0,6."
+        },
+        {
+          "label": "Pertes cuivre établies",
+          "unit": "W",
+          "expected": 1.8,
+          "method": "5 × 0,6² = 1,8."
+        }
+      ]
+    },
+    {
+      "title": "Retour au repos",
+      "task": "Une boucle de 50 mH et 10 Ω porte initialement 2 A. La source est mise à zéro.",
+      "hints": [
+        "Le courant décroît exponentiellement.",
+        "Le stock est proportionnel au carré du courant."
+      ],
+      "parts": [
+        {
+          "label": "Constante de temps",
+          "unit": "s",
+          "expected": 0.005,
+          "method": "0,05/10 = 0,005."
+        },
+        {
+          "label": "Énergie initiale",
+          "unit": "J",
+          "expected": 0.1,
+          "method": "0,05 × 2²/2 = 0,1."
+        },
+        {
+          "label": "Courant à 5 ms",
+          "unit": "A",
+          "expected": 0.73576,
+          "method": "2 exp(−1) ≈ 0,736."
+        }
+      ]
+    },
+    {
+      "title": "Identification",
+      "task": "Sous 9 V, le courant part de zéro et atteint 63,2 % du courant final de 300 mA après 4 ms. Assimilez cette durée à τ.",
+      "hints": [
+        "Trouvez R en régime permanent.",
+        "L = Rτ."
+      ],
+      "parts": [
+        {
+          "label": "Résistance totale",
+          "unit": "Ω",
+          "expected": 30,
+          "method": "9/0,3 = 30."
+        },
+        {
+          "label": "Inductance",
+          "unit": "H",
+          "expected": 0.12,
+          "method": "30 × 0,004 = 0,12."
+        },
+        {
+          "label": "Pente initiale",
+          "unit": "A/s",
+          "expected": 75,
+          "method": "9/0,12 = 75."
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "values": [
+      10,
+      20,
+      100
+    ],
+    "task": "Doublez R. Comparez la durée de montée et la valeur du courant final.",
+    "answer": "La constante de temps passe de 5 à 2,5 ms et le courant final de 500 à 250 mA. Les deux sont inversement proportionnels à R."
+  }
+}
